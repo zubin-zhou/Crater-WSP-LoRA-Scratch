@@ -1,4 +1,4 @@
-strip,draw,split,detector,site,band,catalog_km,wse,lora,scratch,full
+strip,draw,split,detector,site,band,catalog_km,wsp,lora,scratch,full
 west,0,0,0,2,7,13.02229368,10.0,12.69230769,10.0,12.69230769
 west,0,0,0,3,7,17.93919907,15.38461538,18.07692308,,18.07692308
 west,0,0,0,4,7,11.66571064,,10.0,10.0,

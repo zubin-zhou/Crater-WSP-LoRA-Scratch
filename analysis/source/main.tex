@@ -11,7 +11,7 @@ Ceres & Dawn HAMO stereo & HAMO clear mosaic & 3 to 20 & 270 & 49 & 54 & 279 & 4
 \label{tab:routes}
 \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llll@{}}\toprule
 Route or control & Key & Encoder source & Fit on local tiles \\\midrule
-Weight-space editing & $W,T,I,C,D$ or $M$ & Three aligned donors & Freeze merge and fit ridge or trained head\\ 
+Weight-space programming & $W,T,I,C,D$ or $M$ & Three aligned donors & Freeze merge and fit ridge or trained head\\ 
 Low-rank adaptation & $A$ or $G$ & Screened donor ($A$) or mean ($G$) & Train rank-four updates and head\\ 
 Training from scratch & $V$ & Random weights & Train encoder and head jointly\\\midrule
 Single donor & $B$ or $H$ & One screened donor & Fit ridge ($B$) or gradient head ($H$) only\\ 
@@ -22,7 +22,7 @@ Full fine-tuning & $P$ & Original pretrained ViT & Train encoder and head as in 
 & &\multicolumn{3}{c}{Elevation DEMs}&\multicolumn{3}{c}{Grayscale mosaics}\\
 \cmidrule(lr){3-5}\cmidrule(l){6-8}
 Strategy & Merging rule or initialization & 12 tiles & 96 tiles & Gain (pp) & 12 tiles & 96 tiles & Gain (pp)\\\midrule
-WSE & Uniform mean ($W$) & 37.47 & 40.18 & 2.71 & 18.30 & 22.22 & 3.92\\
+WSP & Uniform mean ($W$) & 37.47 & 40.18 & 2.71 & 18.30 & 22.22 & 3.92\\
 & Trim and elect signs ($T$) & 26.02 & 29.66 & 3.64 & 17.61 & 21.14 & 3.53\\
 & Flatten singular values ($I$) & 5.64 & 8.30 & 2.66 & 10.67 & 13.85 & 3.18\\
 & Activation regression, mean prior ($C$) & 37.48 & 40.31 & 2.83 & 17.89 & 21.35 & 3.46\\
@@ -37,7 +37,7 @@ Control & Selected source, ridge head only ($B$) & \textbf{44.92} & 47.32 & 2.40
 \bottomrule\end{tabular*}
 \label{tab:commonroutes}
 \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrrrr@{}}\toprule
-Survey & Model system & Mean WSE ($M$) & Selected LoRA ($A$) & From scratch ($V$) & Scratch $-$ WSE & LoRA $-$ Scratch\\
+Survey & Model system & Mean WSP ($M$) & Selected LoRA ($A$) & From scratch ($V$) & Scratch $-$ WSP & LoRA $-$ Scratch\\
 \midrule
 Western Mars & CNN pair & 13.97 & 31.28 & \textbf{34.34} & $+20.38\,[13.96,26.79]$ & $-3.06\,[-7.35,1.23]$\\
 Western Mars & DINOv3 & 25.09 & \textbf{32.14} & 14.45 & $-10.64\,[-20.97,-0.31]$ & $+17.69\,[7.47,27.91]$\\
@@ -70,7 +70,7 @@ MOMO & $-0.47\,[-2.59,1.65]$ & $+1.27\,[0.01,2.52]$ & $+2.01\,[-0.13,4.16]$ & $+
 \bottomrule\end{tabular*}
 \label{tab:group}
 \begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}llrrrr@{}}\toprule
-Strip & System & WSE & LoRA & Scratch & Full\\\midrule
+Strip & System & WSP & LoRA & Scratch & Full\\\midrule
 West & CNN pair & 24.99 & 43.05 & \textbf{46.80} & ---\\
 West & DINOv3 & 33.93 & 43.76 & 20.80 & \textbf{59.14}\\
 West & MOMO & 33.79 & 34.73 & 22.37 & \textbf{43.49}\\

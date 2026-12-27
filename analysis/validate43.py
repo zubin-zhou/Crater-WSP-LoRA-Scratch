@@ -38,7 +38,7 @@ for i,reg in enumerate(['west','east']):
   area=float(g['A']['km2'])/1e6
   s,l=(int(g['A'][k]) for k in ('refS','refL'))
   assert t[5*i]==[reg.title(),'Catalog',f(s/area),f(l/area),str(s+l),'---','---',f(l*100/(l+s))]
-  for j,(a,name) in enumerate(zip('MAVP',['Mean WSE','Selected LoRA','From scratch','Full fine-tuning']),1):
+  for j,(a,name) in enumerate(zip('MAVP',['Mean WSP','Selected LoRA','From scratch','Full fine-tuning']),1):
    z={key:float(v)for key,v in g[a].items()if key not in ('region','arm')}
    assert t[5*i+j]==['',name,f(z['small']/area),f(z['large']/area),f(z['inrange']),f(z['correct']),'['+f(z['correct_min'])+','+f(z['correct_max'])+']',f(100*z['large']/z['inrange'])],t[5*i+j]
   if reg=='east':

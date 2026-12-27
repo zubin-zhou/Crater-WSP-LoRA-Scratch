@@ -22,7 +22,7 @@ python reproduce.py
 
 Mean catalog recall differences in percentage points at the main candidate limit, with equal weight per body.
 
-| Region | Input | Single-source LoRA minus retraining | Three-source LoRA minus analytic WSE |
+| Region | Input | Single-source LoRA minus retraining | Three-source LoRA minus analytic WSP |
 |---|---|---:|---:|
 | Original | Elevation | +4.80 | +5.68 |
 | Original | Grayscale | +9.25 | +5.49 |

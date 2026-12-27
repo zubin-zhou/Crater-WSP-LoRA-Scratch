@@ -1,4 +1,4 @@
-﻿fit_tiles,modality_H_elevation_P_gray,body_mola_is_Mars,catalog_centers_x120,W_recall_pct,T_recall_pct,I_recall_pct,C_recall_pct,D_recall_pct,G_recall_pct,A_recall_pct,V_recall_pct,B_recall_pct,top_WSE_key
+﻿fit_tiles,modality_H_elevation_P_gray,body_mola_is_Mars,catalog_centers_x120,W_recall_pct,T_recall_pct,I_recall_pct,C_recall_pct,D_recall_pct,G_recall_pct,A_recall_pct,V_recall_pct,B_recall_pct,top_WSP_key
 12,H,lunar,29520,45.80284553,34.08875339,1.12127371,47.09010840,47.77100271,44.17682927,47.20867209,44.51219512,55.90785908,D
 12,H,mola,34920,30.04581901,25.95933562,4.00343643,31.19702176,34.80526919,35.62714777,41.34593356,38.81443299,42.56013746,D
 12,H,mercury,17520,41.39840183,37.89383562,16.83789954,40.63926941,40.29109589,27.33447489,29.62328767,29.25228311,42.85958904,W

@@ -16,7 +16,7 @@ def export(path):
     refs = load("ref")
     with path.open("w", encoding="utf8", newline="") as stream:
         out = csv.writer(stream, lineterminator="\n")
-        out.writerow("strip draw split detector site band catalog_km wse lora scratch full".split())
+        out.writerow("strip draw split detector site band catalog_km wsp lora scratch full".split())
         for strip, ref in refs.items():
             for draw in range(5):
                 for split in range(2):

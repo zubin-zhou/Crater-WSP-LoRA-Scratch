@@ -33,7 +33,7 @@ assert len(records)==16
 
 with (G/'by-body.csv').open('w',newline='',encoding='utf-8-sig')as qst:
  z=csv.writer(qst)
- z.writerow(['fit_tiles','modality_H_elevation_P_gray','body_mola_is_Mars','catalog_centers_x120']+[k+'_recall_pct'for k in arms]+['top_WSE_key'])
+ z.writerow(['fit_tiles','modality_H_elevation_P_gray','body_mola_is_Mars','catalog_centers_x120']+[k+'_recall_pct'for k in arms]+['top_WSP_key'])
  z.writerows(records)
 js(G/'grid.json',report)
 from collections import defaultdict

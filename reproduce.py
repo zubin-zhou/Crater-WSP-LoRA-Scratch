@@ -19,7 +19,7 @@ def rows(name):
 
 def compare():
     print("Q1  CNN recall (%) | grayscale, equal weight per body")
-    print("tiles   mean WSE   anchored D   LoRA   scratch   ridge control")
+    print("tiles   mean WSP   anchored D   LoRA   scratch   ridge control")
     for n in ("12", "96"):
         group = [r for r in rows("cnn.csv") if r["fit_tiles"] == n
                  and r["modality_H_elevation_P_gray"] == "P"]
@@ -46,7 +46,7 @@ def survey(strip):
     print(f"\nQ3  Mars {strip} | DINOv3, {lists} lists, complete sites, 20 km cut")
     print(f"Catalog: {len(large)//lists}/{len(group)//lists} large ({len(large)/len(group):.2%})")
     print("route     correct bin    large among hits    true large retained/list")
-    for arm in ("wse", "lora", "scratch", "full"):
+    for arm in ("wsp", "lora", "scratch", "full"):
         hits = [r for r in group if r[arm]]
         upper = sum(status(r, arm) == "large" for r in hits)
         kept = sum(status(r, arm) == "large" for r in large)
@@ -54,12 +54,12 @@ def survey(strip):
         print(f"{arm:8}  {correct/len(group):10.2%}  {upper/len(hits):17.2%}  {kept/lists:25.2f}")
 
     def net(before):
-        return sum(int(status(r, "wse") == before and status(r, "lora") == "large")
-                   - int(status(r, "lora") == before and status(r, "wse") == "large")
+        return sum(int(status(r, "wsp") == before and status(r, "lora") == "large")
+                   - int(status(r, "lora") == before and status(r, "wsp") == "large")
                    for r in large) / lists
 
     recovery, correction = net("miss"), net("small")
-    print(f"LoRA vs WSE: {recovery+correction:+.2f} large sites/list"
+    print(f"LoRA vs WSP: {recovery+correction:+.2f} large sites/list"
           f" = {recovery:+.2f} net recoveries {correction:+.2f} net size corrections")
 
 

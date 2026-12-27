@@ -25,11 +25,11 @@ Each row in **cnn.csv** is one body, modality and fitting budget. Read `mola` as
 | G, A | LoRA from a mean or selected donor |
 | V, B | Training from scratch, screened donor with ridge head |
 
-Use the same edit across bodies for the overall comparison. The best edit in each row is a descriptive label. Picking each body's winner gives a different estimand.
+Use the same rule across bodies for the overall comparison. The best rule in each row is a descriptive label. Picking each body's winner gives a different estimand.
 
 ## Q2 · Training controls
 
-**vit.csv** reports recall percentages. W is mean WSE, A is selected LoRA, H trains the selected donor's head, and A0 applies LoRA directly to the pretrained weights. V trains from scratch. P fully updates the pretrained model. P minus V isolates initialization under matched full updates. A minus V also changes which parameters are updated. Mars_E is reported separately from the western Mars and lunar comparison. The memory records cover a single paired draw and split per configuration.
+**vit.csv** reports recall percentages. W is mean WSP, A is selected LoRA, H trains the selected donor's head, and A0 applies LoRA directly to the pretrained weights. V trains from scratch. P fully updates the pretrained model. P minus V isolates initialization under matched full updates. A minus V also changes which parameters are updated. Mars_E is reported separately from the western Mars and lunar comparison. The memory records cover a single paired draw and split per configuration.
 
 ## Q3 · Follow a site
 
@@ -39,6 +39,10 @@ In **sites.csv**, filter by strip and site, then compare the four route columns 
 * Complete sites pass the survey boundary check at their catalog diameter. The size bins split at 20 km, including 20 in the upper bin. Correct-bin recall divides same-bin matches by all complete sites. Large share divides upper-bin predictions by all assigned hits, pooled across lists.
 * For large catalog sites, count transitions from missed to correctly large and subtract the reverse. Repeat for small to large. Divide each net count by 20. These components depend on matching. The full replay checks alternatives.
 * The common-interior density study uses a stricter area mask and a 10 to 40 km window. Its east–west difference is a diagnostic of differential misses. It cannot establish a geological age difference. The two strips are reused across analyses.
+
+## What a raw-data rerun would require
+
+The two commands on the home page start from stored results. A new fit requires the exact source rasters and corrected catalogs below, projection and tile definitions, rim labels, donor and target splits, initialization weights, training schedules, calibration, circle extraction and one-to-one matching. The current package does not include a portable implementation of that pipeline. The original timestamped radius refit plan retains its historical terminology for hash verification.
 
 ## Input sources and terms
 

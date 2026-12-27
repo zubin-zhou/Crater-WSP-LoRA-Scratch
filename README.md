@@ -1,5 +1,5 @@
 <h1 align="center">AI4PS</h1>
-<p align="center"><strong>Weight-Space Editing, LoRA or Training from Scratch?<br>How Model Choice Shapes Planetary Crater Counts</strong></p>
+<p align="center"><strong>Weight-Space Programming, LoRA or Training from Scratch?<br>How Model Choice Shapes Planetary Crater Counts</strong></p>
 <p align="center">
   <a href="https://raw.githubusercontent.com/zubin-zhou/AI4PS/main/kits/AI4PS-Quickstart.zip"><strong>Quickstart ZIP</strong></a> &nbsp;·&nbsp;
   <a href="#reproduce-the-results">Run locally</a> &nbsp;·&nbsp;
@@ -7,6 +7,8 @@
   <a href="https://codeload.github.com/zubin-zhou/AI4PS/zip/refs/heads/main">Full ZIP</a>
 </p>
 <p align="center">Moon &nbsp;·&nbsp; Mars &nbsp;·&nbsp; Mercury &nbsp;·&nbsp; Ceres<br>4 planetary bodies &nbsp; / &nbsp; 2 CNNs &nbsp; / &nbsp; 2 vision transformers</p>
+
+**Weight-space programming (WSP)** combines aligned donor weights. **LoRA** learns low-rank updates. **Training from scratch** starts from random weights.
 
 **Which training strategy recovers more craters in the right size bin when a survey team can inspect only a fixed number of candidates?**
 
@@ -25,12 +27,12 @@ python reproduce.py
 On Windows, `py reproduce.py` also works. On macOS or Linux, try `python3`. The command checks three CSV files and prints the comparisons below. Its last line should read
 
 ```text
-LoRA vs WSE: +4.40 large sites/list = +3.15 net recoveries +1.25 net size corrections
+LoRA vs WSP: +4.40 large sites/list = +3.15 net recoveries +1.25 net size corrections
 ```
 
 | Question | What to inspect | Open the records |
 |:--|:--|:--|
-| **Q1** When does each route lead? | Compare 12 and 96 fitting tiles. A screened single donor leads on grayscale at 12. At 96, selected LoRA and scratch both surpass all five CNN edits on average. | [Four-body results](data/cnn.csv) |
+| **Q1** When does each route lead? | Compare 12 and 96 fitting tiles. A screened single donor leads on grayscale at 12. At 96, selected LoRA and scratch both surpass all five CNN WSP rules on average. | [Four-body results](data/cnn.csv) |
 | **Q2** Which training choices drive the gap? | Hold full updates fixed. Pretraining adds 19.01 to 38.88 recall points on the Moon and western Mars across two ViTs. | [Initialization controls](data/vit.csv) |
 | **Q3** Which craters enter the size distribution? | Follow 275 complete sites across 20 paired lists per strip. Use `python reproduce.py --strip both` for both regions. | [5,500 paired records](data/sites.csv) |
 

@@ -17,7 +17,7 @@ ink='#192D3B';teal='#00685F';verm='#A74115';grid='#CBD3D7'
 def text(x,y,t,bold=False,size=8,ha='left',color=ink):
  fig.text(x,y,t,ha=ha,va='center',fontweight='bold'if bold else 'normal',fontsize=size,color=color)
 text(.001,.942,'(a)  Large craters per list',True,9)
-text(.432,.942,'(b)  LoRA minus mean WSE, all sizes (pp)',True,9)
+text(.432,.942,'(b)  LoRA minus mean WSP, all sizes (pp)',True,9)
 left=.109;step=.097;ht=.173;cy=.652
 for j,name in enumerate(['Miss','Wrong','Correct']):
  text(left+(j+.5)*step,.804,name,True,7.65,'center')
