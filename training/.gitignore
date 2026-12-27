@@ -1,0 +1,12 @@
+.venv*/
+__pycache__/
+.ruff_cache/
+raw/
+weights/
+work/
+*.pt
+*.pth
+*.safetensors
+*.npz
+*.npy
+*.tif

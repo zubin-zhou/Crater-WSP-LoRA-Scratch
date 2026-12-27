@@ -42,7 +42,7 @@ In **sites.csv**, filter by strip and site, then compare the four route columns 
 
 ## What a raw-data rerun would require
 
-The two commands on the home page start from stored results. A new fit requires the exact source rasters and corrected catalogs below, projection and tile definitions, rim labels, donor and target splits, initialization weights, training schedules, calibration, circle extraction and one-to-one matching. The current package does not include a portable implementation of that pipeline. The original timestamped radius refit plan retains its historical terminology for hash verification.
+The statistical replay starts from derived records. For a fresh fit, follow the [western Mars training guide](../training/README.md) and use its [specific image and checkpoint list](../training/docs/data.md). The provider table below covers the broader manuscript, including elevation products. See [validation scope](validation.md) for the limits of cross-environment comparisons. The original timestamped radius refit plan retains its historical terminology for hash verification.
 
 ## Input sources and terms
 

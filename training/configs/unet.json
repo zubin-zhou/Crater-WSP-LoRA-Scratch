@@ -1,0 +1,13 @@
+{
+  "model": "unet",
+  "run": "unet",
+  "caps": [
+    178,
+    357,
+    714
+  ],
+  "detectors": [
+    "ring",
+    "vote"
+  ]
+}

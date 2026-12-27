@@ -1,0 +1,13 @@
+{
+  "model": "dinov3",
+  "run": "dinov3",
+  "caps": [
+    178,
+    357,
+    714
+  ],
+  "detectors": [
+    "ring",
+    "vote"
+  ]
+}

@@ -1,53 +1,67 @@
 <h1 align="center">AI4PS</h1>
 <p align="center"><strong>Weight-Space Programming, LoRA or Training from Scratch?<br>How Model Choice Shapes Planetary Crater Counts</strong></p>
 <p align="center">
-  <a href="https://raw.githubusercontent.com/zubin-zhou/AI4PS/main/kits/AI4PS-Quickstart.zip"><strong>Quickstart ZIP</strong></a> &nbsp;·&nbsp;
-  <a href="#reproduce-the-results">Run locally</a> &nbsp;·&nbsp;
-  <a href="docs/guide.md">Experiment guide</a> &nbsp;·&nbsp;
-  <a href="https://codeload.github.com/zubin-zhou/AI4PS/zip/refs/heads/main">Full ZIP</a>
+  <a href="kits/AI4PS-Quickstart.zip"><strong>Quickstart ZIP</strong></a> &nbsp;·&nbsp;
+  <a href="docs/guide.md">Paper results</a> &nbsp;·&nbsp;
+  <a href="training/README.md">Train a model</a> &nbsp;·&nbsp;
+  <a href="training/docs/data.md">Data and weights</a>
 </p>
-<p align="center">Moon &nbsp;·&nbsp; Mars &nbsp;·&nbsp; Mercury &nbsp;·&nbsp; Ceres<br>4 planetary bodies &nbsp; / &nbsp; 2 CNNs &nbsp; / &nbsp; 2 vision transformers</p>
+<p align="center">Moon &nbsp;·&nbsp; Mars &nbsp;·&nbsp; Mercury &nbsp;·&nbsp; Ceres</p>
 
-**Weight-space programming (WSP)** combines aligned donor weights. **LoRA** learns low-rank updates. **Training from scratch** starts from random weights.
+**Which training strategy recovers more craters in the right size bin when a survey team can inspect only a fixed number of candidates?** Weight-space programming (WSP) combines aligned donor weights. Selected LoRA adapts a donor with low-rank updates. Training from scratch fits a randomly initialized network.
 
-**Which training strategy recovers more craters in the right size bin when a survey team can inspect only a fixed number of candidates?**
+## Start here
+
+Run commands from the repository root. Start with the first row for a quick check without installing packages.
+
+| Goal | Command | What you need |
+|---|---|---|
+| Read the three main comparisons | `python ai4ps.py replay` | Python 3.9+ |
+| [Audit the paper tables](#full-statistical-replay) | `python ai4ps.py replay --full` | CPU and [replay packages](requirements.txt) |
+| [Test the detectors](#train-on-western-mars) | `python ai4ps.py smoke` | CPU and [training preparation packages](training/requirements.txt) |
+| [Inspect a training profile](training/docs/experiments.md) | `python ai4ps.py plan momo` | Python 3.10 or 3.11 |
+| [Fit and score models](training/README.md) | `python ai4ps.py prepare` then follow the backbone guide | Local products and a compatible accelerator |
+
+For the standalone [Quickstart ZIP](kits/AI4PS-Quickstart.zip), extract it and run `python reproduce.py`. That command also remains available in the full repository.
+
+## Reproduce the results
 
 ![Eastern Mars. Scratch comes closest to the catalog share of large craters but retains only 5.50 of 31 per list, compared with 11.50 for selected LoRA.](docs/overview.png)
 
 On eastern Mars, training from scratch gets close to the catalog fraction of large craters (28.22% vs 29.25%). Yet it keeps only **5.50 of 31** large sites per list. Tracing the same sites across routes reveals which craters went missing and which crossed the 20 km boundary.
 
-## Reproduce the results
-
-**Quickstart** · Download the [small ZIP](https://raw.githubusercontent.com/zubin-zhou/AI4PS/main/kits/AI4PS-Quickstart.zip), extract it, and open a terminal next to `reproduce.py`. Python 3.9+ is enough. No packages, GPU, account or network connection are needed after extraction.
-
-```bash
-python reproduce.py
-```
-
-On Windows, `py reproduce.py` also works. On macOS or Linux, try `python3`. The command checks three CSV files and prints the comparisons below. Its last line should read
-
-```text
-LoRA vs WSP: +4.40 large sites/list = +3.15 net recoveries +1.25 net size corrections
-```
-
 | Question | What to inspect | Open the records |
 |:--|:--|:--|
 | **Q1** When does each route lead? | Compare 12 and 96 fitting tiles. A screened single donor leads on grayscale at 12. At 96, selected LoRA and scratch both surpass all five CNN WSP rules on average. | [Four-body results](data/cnn.csv) |
 | **Q2** Which training choices drive the gap? | Hold full updates fixed. Pretraining adds 19.01 to 38.88 recall points on the Moon and western Mars across two ViTs. | [Initialization controls](data/vit.csv) |
-| **Q3** Which craters enter the size distribution? | Follow 275 complete sites across 20 paired lists per strip. Use `python reproduce.py --strip both` for both regions. | [5,500 paired records](data/sites.csv) |
+| **Q3** Which craters enter the size distribution? | Follow 275 complete sites across 20 paired lists per strip. Use `python ai4ps.py replay --strip both` for both regions. | [5,500 paired records](data/sites.csv) |
 
-### Full statistical replay
+## Full statistical replay
 
-Download the [full repository](https://codeload.github.com/zubin-zhou/AI4PS/zip/refs/heads/main) and extract it, or run `git clone https://github.com/zubin-zhou/AI4PS.git` and `cd AI4PS`. In the repository root, use a fresh Python 3.9–3.12 environment.
+In a fresh Python 3.10 environment, run:
 
 ```bash
 python -m pip install -r requirements.txt
-python reproduce.py --full
+python ai4ps.py replay --strip both --full
 ```
 
-The full run checks manuscript values against stored experimental outputs, reruns paired analyses and verifies that the three quickstart exports agree byte for byte. It works in a temporary directory. The final line is `PASS  Full replay and all three quickstart exports agree.`
+The replay reads archived experimental outputs, reruns the paired analyses in a temporary folder and checks all three CSV exports byte for byte. The last line is `PASS  Full replay and all three quickstart exports agree.` See the [table map](docs/guide.md) for denominators, controls and matching assumptions.
 
-**Scope** · This release supports statistical reproduction from archived records. Model fitting, raw imagery, weights, and new GPU measurements are outside the replay. Full fine-tuning is an initialization and resource control. See the [guide](docs/guide.md) for denominators, data providers, matching assumptions and table coverage.
+## Train on western Mars
+
+Use a **separate environment** for preparation and scoring. The replay and image-processing stacks pin different NumPy and SciPy versions. With Python 3.10 or 3.11:
+
+```bash
+python -m pip install -r training/requirements.txt
+python ai4ps.py doctor
+python ai4ps.py smoke
+```
+
+The smoke test generates a synthetic rim and checks both detectors and one-to-one matching. No imagery, model checkpoint or accelerator is needed for this step.
+
+The [training example](training/README.md) uses U-Net, DINOv3 and MOMO on one western Mars allocation with 96 fitting tiles, eight calibration tiles and 291 reference centers. Supply the [original products and checkpoints](training/docs/data.md). Training writes new predictions to `work/runs/`. Read [what was verified](docs/validation.md) before comparing them with the paper.
+
+**Scope.** Archived comparisons cover the manuscript experiments. The training example covers one region and one allocation. Its recall uses all 291 centers and three inspection budgets. The Q3 size-bin analysis above restricts the sample to complete sites. These denominators answer different questions.
 
 <details>
 <summary>Version and earlier experiments</summary>
