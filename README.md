@@ -1,10 +1,10 @@
 <h1 align="center">AI4PS</h1>
 <p align="center"><strong>Weight-Space Editing, LoRA or Training from Scratch?<br>How Model Choice Shapes Planetary Crater Counts</strong></p>
 <p align="center">
-  <a href="https://github.com/zubin-zhou/AI4PS/raw/refs/heads/main/kits/AI4PS-Quickstart.zip"><strong>Quickstart ZIP</strong></a> &nbsp;·&nbsp;
+  <a href="https://raw.githubusercontent.com/zubin-zhou/AI4PS/main/kits/AI4PS-Quickstart.zip"><strong>Quickstart ZIP</strong></a> &nbsp;·&nbsp;
   <a href="#reproduce-the-results">Run locally</a> &nbsp;·&nbsp;
   <a href="docs/guide.md">Experiment guide</a> &nbsp;·&nbsp;
-  <a href="https://github.com/zubin-zhou/AI4PS/archive/refs/heads/main.zip">Full ZIP</a>
+  <a href="https://codeload.github.com/zubin-zhou/AI4PS/zip/refs/heads/main">Full ZIP</a>
 </p>
 <p align="center">Moon &nbsp;·&nbsp; Mars &nbsp;·&nbsp; Mercury &nbsp;·&nbsp; Ceres<br>4 planetary bodies &nbsp; / &nbsp; 2 CNNs &nbsp; / &nbsp; 2 vision transformers</p>
 
@@ -16,7 +16,7 @@ On eastern Mars, training from scratch gets close to the catalog fraction of lar
 
 ## Reproduce the results
 
-**Quickstart** · Download the [small ZIP](https://github.com/zubin-zhou/AI4PS/raw/refs/heads/main/kits/AI4PS-Quickstart.zip), extract it, and open a terminal next to `reproduce.py`. Python 3.9+ is enough. No packages, GPU, account or network connection are needed after extraction.
+**Quickstart** · Download the [small ZIP](https://raw.githubusercontent.com/zubin-zhou/AI4PS/main/kits/AI4PS-Quickstart.zip), extract it, and open a terminal next to `reproduce.py`. Python 3.9+ is enough. No packages, GPU, account or network connection are needed after extraction.
 
 ```bash
 python reproduce.py
@@ -36,7 +36,7 @@ LoRA vs WSE: +4.40 large sites/list = +3.15 net recoveries +1.25 net size correc
 
 ### Full statistical replay
 
-Download the [full repository](https://github.com/zubin-zhou/AI4PS/archive/refs/heads/main.zip) and extract it, or clone it with Git. In the repository root, use a fresh Python 3.9–3.12 environment.
+Download the [full repository](https://codeload.github.com/zubin-zhou/AI4PS/zip/refs/heads/main) and extract it, or run `git clone https://github.com/zubin-zhou/AI4PS.git` and `cd AI4PS`. In the repository root, use a fresh Python 3.9–3.12 environment.
 
 ```bash
 python -m pip install -r requirements.txt
