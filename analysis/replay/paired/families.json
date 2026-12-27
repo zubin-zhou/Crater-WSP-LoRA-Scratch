@@ -1,0 +1,26 @@
+{
+  "transitions": {
+    "contrasts": 120,
+    "nonconstant": 120,
+    "critical": 3.965362838119849,
+    "retained": 10000
+  },
+  "interaction": {
+    "contrasts": 18,
+    "nonconstant": 18,
+    "critical": 3.100193998464087,
+    "retained": 10000
+  },
+  "common": {
+    "contrasts": 80,
+    "nonconstant": 80,
+    "critical": 3.901717100247516,
+    "retained": 10000
+  },
+  "sizes": {
+    "contrasts": 80,
+    "nonconstant": 80,
+    "critical": 4.200521640244525,
+    "retained": 10000
+  }
+}

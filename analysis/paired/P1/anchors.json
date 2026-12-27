@@ -1,0 +1,1805 @@
+{
+  "stats": "b3a61ee290e923ef71b7e6d178ef9692b3d84c9e278238648b7b30e6feea09ee",
+  "controls": [
+    {
+      "region": "west",
+      "width": 0,
+      "detector": 0,
+      "cap": 357,
+      "proposed": 357,
+      "sites": 169,
+      "hits": 168,
+      "bias": -2.348770557695624,
+      "mae": 4.665747610063612,
+      "share": 0.0274997633330676,
+      "mask": "0e7323807520518500226b83124671f155ffbb81e83bc2217b32803b8809b2d3"
+    },
+    {
+      "region": "west",
+      "width": 0,
+      "detector": 1,
+      "cap": 357,
+      "proposed": 357,
+      "sites": 169,
+      "hits": 159,
+      "bias": -10.545427096591427,
+      "mae": 12.152796696628798,
+      "share": 0.0274997633330676,
+      "mask": "0e7323807520518500226b83124671f155ffbb81e83bc2217b32803b8809b2d3"
+    },
+    {
+      "region": "west",
+      "width": 1,
+      "detector": 0,
+      "cap": 357,
+      "proposed": 357,
+      "sites": 169,
+      "hits": 168,
+      "bias": -2.16360330574387,
+      "mae": 4.635780001197626,
+      "share": 0.012362266073421556,
+      "mask": "3fed91e0ba54a713daf772ff6a0cd42d44b0521183a834941a65e36c41b559c3"
+    },
+    {
+      "region": "west",
+      "width": 1,
+      "detector": 1,
+      "cap": 357,
+      "proposed": 357,
+      "sites": 169,
+      "hits": 159,
+      "bias": -10.10464488070098,
+      "mae": 12.015988731613792,
+      "share": 0.012362266073421556,
+      "mask": "3fed91e0ba54a713daf772ff6a0cd42d44b0521183a834941a65e36c41b559c3"
+    },
+    {
+      "region": "west",
+      "width": 2,
+      "detector": 0,
+      "cap": 357,
+      "proposed": 357,
+      "sites": 169,
+      "hits": 168,
+      "bias": -2.141903942109136,
+      "mae": 4.59465577167371,
+      "share": 0.024495494608976404,
+      "mask": "ef82fbb99689ca12076b6e2dc5df216bbf26ab3b2569faa40e1360a834986ebe"
+    },
+    {
+      "region": "west",
+      "width": 2,
+      "detector": 1,
+      "cap": 357,
+      "proposed": 357,
+      "sites": 169,
+      "hits": 160,
+      "bias": -10.777474041856536,
+      "mae": 12.473049867216448,
+      "share": 0.024495494608976404,
+      "mask": "ef82fbb99689ca12076b6e2dc5df216bbf26ab3b2569faa40e1360a834986ebe"
+    },
+    {
+      "region": "west",
+      "width": 3,
+      "detector": 0,
+      "cap": 357,
+      "proposed": 357,
+      "sites": 169,
+      "hits": 168,
+      "bias": -2.3441278067483684,
+      "mae": 4.632887363988395,
+      "share": 0.03643720977160395,
+      "mask": "f94fddd673beaecb661555e66aaa6541c9905039aa1fa849356e87b57b0c1141"
+    },
+    {
+      "region": "west",
+      "width": 3,
+      "detector": 1,
+      "cap": 357,
+      "proposed": 357,
+      "sites": 169,
+      "hits": 159,
+      "bias": -10.257048711763641,
+      "mae": 12.032579916996003,
+      "share": 0.03643720977160395,
+      "mask": "f94fddd673beaecb661555e66aaa6541c9905039aa1fa849356e87b57b0c1141"
+    },
+    {
+      "region": "east",
+      "width": 1,
+      "detector": 0,
+      "cap": 255,
+      "proposed": 255,
+      "sites": 106,
+      "hits": 106,
+      "bias": -2.8689024303648583,
+      "mae": 4.311849767356721,
+      "share": 0.0102783203125,
+      "mask": "841b2632da45e70296b51ec5048299b1e8e940a81afa7a19b5edadd0e0d1ea5b"
+    },
+    {
+      "region": "east",
+      "width": 1,
+      "detector": 1,
+      "cap": 255,
+      "proposed": 255,
+      "sites": 106,
+      "hits": 100,
+      "bias": -7.661740198730112,
+      "mae": 10.192270575185498,
+      "share": 0.0102783203125,
+      "mask": "841b2632da45e70296b51ec5048299b1e8e940a81afa7a19b5edadd0e0d1ea5b"
+    },
+    {
+      "region": "east",
+      "width": 2,
+      "detector": 0,
+      "cap": 255,
+      "proposed": 255,
+      "sites": 106,
+      "hits": 106,
+      "bias": -2.793892962076155,
+      "mae": 4.275425568209158,
+      "share": 0.020450265066964287,
+      "mask": "39d625d2f9253718800bff512c161e8acec673f167dd4c67d33244d0338df3b7"
+    },
+    {
+      "region": "east",
+      "width": 2,
+      "detector": 1,
+      "cap": 255,
+      "proposed": 255,
+      "sites": 106,
+      "hits": 100,
+      "bias": -7.8953575665145,
+      "mae": 10.425887942969887,
+      "share": 0.020450265066964287,
+      "mask": "39d625d2f9253718800bff512c161e8acec673f167dd4c67d33244d0338df3b7"
+    },
+    {
+      "region": "east",
+      "width": 3,
+      "detector": 0,
+      "cap": 255,
+      "proposed": 255,
+      "sites": 106,
+      "hits": 106,
+      "bias": -2.6648836096170787,
+      "mae": 4.250053772288496,
+      "share": 0.030495779854910716,
+      "mask": "9e49d723d6b8d59b50e9b094e4701f5548b89881687dc7bff0fc74811d16d824"
+    },
+    {
+      "region": "east",
+      "width": 3,
+      "detector": 1,
+      "cap": 255,
+      "proposed": 255,
+      "sites": 106,
+      "hits": 100,
+      "bias": -7.573248899940145,
+      "mae": 9.981947484767717,
+      "share": 0.030495779854910716,
+      "mask": "9e49d723d6b8d59b50e9b094e4701f5548b89881687dc7bff0fc74811d16d824"
+    }
+  ],
+  "replicate": [
+    {
+      "region": "west",
+      "model": "d3",
+      "arm": "M",
+      "rims": "full",
+      "size": "all",
+      "N": "169",
+      "lists": "20",
+      "hit": "35.443787",
+      "same": "33.934911",
+      "cross": "1.508876",
+      "miss": "64.556213",
+      "bias": "-9.760716",
+      "mae": "11.773539",
+      "medae": "12.259967",
+      "matches": "1198"
+    },
+    {
+      "region": "west",
+      "model": "d3",
+      "arm": "A",
+      "rims": "full",
+      "size": "all",
+      "N": "169",
+      "lists": "20",
+      "hit": "45.769231",
+      "same": "43.757396",
+      "cross": "2.011834",
+      "miss": "54.230769",
+      "bias": "-7.858465",
+      "mae": "10.532224",
+      "medae": "10.504964",
+      "matches": "1547"
+    },
+    {
+      "region": "west",
+      "model": "d3",
+      "arm": "V",
+      "rims": "full",
+      "size": "all",
+      "N": "169",
+      "lists": "20",
+      "hit": "21.715976",
+      "same": "20.798817",
+      "cross": "0.91716",
+      "miss": "78.284024",
+      "bias": "-9.744984",
+      "mae": "11.389118",
+      "medae": "11.690768",
+      "matches": "734"
+    },
+    {
+      "region": "west",
+      "model": "d3",
+      "arm": "P",
+      "rims": "full",
+      "size": "all",
+      "N": "169",
+      "lists": "20",
+      "hit": "62.899408",
+      "same": "59.142012",
+      "cross": "3.757396",
+      "miss": "37.100592",
+      "bias": "-7.090707",
+      "mae": "9.702264",
+      "medae": "8.8668",
+      "matches": "2126"
+    },
+    {
+      "region": "east",
+      "model": "d3",
+      "arm": "M",
+      "rims": "full",
+      "size": "all",
+      "N": "106",
+      "lists": "20",
+      "hit": "34.339623",
+      "same": "31.367925",
+      "cross": "2.971698",
+      "miss": "65.660377",
+      "bias": "-9.888171",
+      "mae": "11.489913",
+      "medae": "11.393753",
+      "matches": "728"
+    },
+    {
+      "region": "east",
+      "model": "d3",
+      "arm": "A",
+      "rims": "full",
+      "size": "all",
+      "N": "106",
+      "lists": "20",
+      "hit": "44.386792",
+      "same": "41.650943",
+      "cross": "2.735849",
+      "miss": "55.613208",
+      "bias": "-6.765731",
+      "mae": "9.924729",
+      "medae": "8.346586",
+      "matches": "941"
+    },
+    {
+      "region": "east",
+      "model": "d3",
+      "arm": "V",
+      "rims": "full",
+      "size": "all",
+      "N": "106",
+      "lists": "20",
+      "hit": "19.056604",
+      "same": "17.641509",
+      "cross": "1.415094",
+      "miss": "80.943396",
+      "bias": "-9.780687",
+      "mae": "11.108113",
+      "medae": "11.493402",
+      "matches": "404"
+    },
+    {
+      "region": "east",
+      "model": "d3",
+      "arm": "P",
+      "rims": "full",
+      "size": "all",
+      "N": "106",
+      "lists": "20",
+      "hit": "64.481132",
+      "same": "60.707547",
+      "cross": "3.773585",
+      "miss": "35.518868",
+      "bias": "-5.897446",
+      "mae": "8.489742",
+      "medae": "7.220932",
+      "matches": "1367"
+    }
+  ],
+  "check248": [
+    {
+      "region": "west",
+      "condition": "grid",
+      "arm": "M",
+      "det": "both",
+      "matches": 1198
+    },
+    {
+      "region": "west",
+      "condition": "grid",
+      "arm": "M",
+      "det": "ring",
+      "matches": 618
+    },
+    {
+      "region": "west",
+      "condition": "grid",
+      "arm": "M",
+      "det": "vote",
+      "matches": 580
+    },
+    {
+      "region": "west",
+      "condition": "grid",
+      "arm": "A",
+      "det": "both",
+      "matches": 1547
+    },
+    {
+      "region": "west",
+      "condition": "grid",
+      "arm": "A",
+      "det": "ring",
+      "matches": 832
+    },
+    {
+      "region": "west",
+      "condition": "grid",
+      "arm": "A",
+      "det": "vote",
+      "matches": 715
+    },
+    {
+      "region": "west",
+      "condition": "grid",
+      "arm": "V",
+      "det": "both",
+      "matches": 734
+    },
+    {
+      "region": "west",
+      "condition": "grid",
+      "arm": "V",
+      "det": "ring",
+      "matches": 400
+    },
+    {
+      "region": "west",
+      "condition": "grid",
+      "arm": "V",
+      "det": "vote",
+      "matches": 334
+    },
+    {
+      "region": "west",
+      "condition": "grid",
+      "arm": "H",
+      "det": "both",
+      "matches": 1325
+    },
+    {
+      "region": "west",
+      "condition": "grid",
+      "arm": "H",
+      "det": "ring",
+      "matches": 702
+    },
+    {
+      "region": "west",
+      "condition": "grid",
+      "arm": "H",
+      "det": "vote",
+      "matches": 623
+    },
+    {
+      "region": "west",
+      "condition": "grid",
+      "arm": "P",
+      "det": "both",
+      "matches": 2126
+    },
+    {
+      "region": "west",
+      "condition": "grid",
+      "arm": "P",
+      "det": "ring",
+      "matches": 1115
+    },
+    {
+      "region": "west",
+      "condition": "grid",
+      "arm": "P",
+      "det": "vote",
+      "matches": 1011
+    },
+    {
+      "region": "west",
+      "condition": "grid",
+      "arm": "A0",
+      "det": "both",
+      "matches": 1461
+    },
+    {
+      "region": "west",
+      "condition": "grid",
+      "arm": "A0",
+      "det": "ring",
+      "matches": 789
+    },
+    {
+      "region": "west",
+      "condition": "grid",
+      "arm": "A0",
+      "det": "vote",
+      "matches": 672
+    },
+    {
+      "region": "west",
+      "condition": "one_rematched",
+      "arm": "M",
+      "det": "both",
+      "matches": 1243
+    },
+    {
+      "region": "west",
+      "condition": "one_rematched",
+      "arm": "M",
+      "det": "ring",
+      "matches": 642
+    },
+    {
+      "region": "west",
+      "condition": "one_rematched",
+      "arm": "M",
+      "det": "vote",
+      "matches": 601
+    },
+    {
+      "region": "west",
+      "condition": "one_rematched",
+      "arm": "A",
+      "det": "both",
+      "matches": 1587
+    },
+    {
+      "region": "west",
+      "condition": "one_rematched",
+      "arm": "A",
+      "det": "ring",
+      "matches": 852
+    },
+    {
+      "region": "west",
+      "condition": "one_rematched",
+      "arm": "A",
+      "det": "vote",
+      "matches": 735
+    },
+    {
+      "region": "west",
+      "condition": "one_rematched",
+      "arm": "V",
+      "det": "both",
+      "matches": 771
+    },
+    {
+      "region": "west",
+      "condition": "one_rematched",
+      "arm": "V",
+      "det": "ring",
+      "matches": 414
+    },
+    {
+      "region": "west",
+      "condition": "one_rematched",
+      "arm": "V",
+      "det": "vote",
+      "matches": 357
+    },
+    {
+      "region": "west",
+      "condition": "one_rematched",
+      "arm": "H",
+      "det": "both",
+      "matches": 1367
+    },
+    {
+      "region": "west",
+      "condition": "one_rematched",
+      "arm": "H",
+      "det": "ring",
+      "matches": 724
+    },
+    {
+      "region": "west",
+      "condition": "one_rematched",
+      "arm": "H",
+      "det": "vote",
+      "matches": 643
+    },
+    {
+      "region": "west",
+      "condition": "one_rematched",
+      "arm": "P",
+      "det": "both",
+      "matches": 2169
+    },
+    {
+      "region": "west",
+      "condition": "one_rematched",
+      "arm": "P",
+      "det": "ring",
+      "matches": 1129
+    },
+    {
+      "region": "west",
+      "condition": "one_rematched",
+      "arm": "P",
+      "det": "vote",
+      "matches": 1040
+    },
+    {
+      "region": "west",
+      "condition": "one_rematched",
+      "arm": "A0",
+      "det": "both",
+      "matches": 1504
+    },
+    {
+      "region": "west",
+      "condition": "one_rematched",
+      "arm": "A0",
+      "det": "ring",
+      "matches": 811
+    },
+    {
+      "region": "west",
+      "condition": "one_rematched",
+      "arm": "A0",
+      "det": "vote",
+      "matches": 693
+    },
+    {
+      "region": "west",
+      "condition": "two_rematched",
+      "arm": "M",
+      "det": "both",
+      "matches": 1291
+    },
+    {
+      "region": "west",
+      "condition": "two_rematched",
+      "arm": "M",
+      "det": "ring",
+      "matches": 677
+    },
+    {
+      "region": "west",
+      "condition": "two_rematched",
+      "arm": "M",
+      "det": "vote",
+      "matches": 614
+    },
+    {
+      "region": "west",
+      "condition": "two_rematched",
+      "arm": "A",
+      "det": "both",
+      "matches": 1601
+    },
+    {
+      "region": "west",
+      "condition": "two_rematched",
+      "arm": "A",
+      "det": "ring",
+      "matches": 856
+    },
+    {
+      "region": "west",
+      "condition": "two_rematched",
+      "arm": "A",
+      "det": "vote",
+      "matches": 745
+    },
+    {
+      "region": "west",
+      "condition": "two_rematched",
+      "arm": "V",
+      "det": "both",
+      "matches": 835
+    },
+    {
+      "region": "west",
+      "condition": "two_rematched",
+      "arm": "V",
+      "det": "ring",
+      "matches": 442
+    },
+    {
+      "region": "west",
+      "condition": "two_rematched",
+      "arm": "V",
+      "det": "vote",
+      "matches": 393
+    },
+    {
+      "region": "west",
+      "condition": "two_rematched",
+      "arm": "H",
+      "det": "both",
+      "matches": 1413
+    },
+    {
+      "region": "west",
+      "condition": "two_rematched",
+      "arm": "H",
+      "det": "ring",
+      "matches": 743
+    },
+    {
+      "region": "west",
+      "condition": "two_rematched",
+      "arm": "H",
+      "det": "vote",
+      "matches": 670
+    },
+    {
+      "region": "west",
+      "condition": "two_rematched",
+      "arm": "P",
+      "det": "both",
+      "matches": 2192
+    },
+    {
+      "region": "west",
+      "condition": "two_rematched",
+      "arm": "P",
+      "det": "ring",
+      "matches": 1134
+    },
+    {
+      "region": "west",
+      "condition": "two_rematched",
+      "arm": "P",
+      "det": "vote",
+      "matches": 1058
+    },
+    {
+      "region": "west",
+      "condition": "two_rematched",
+      "arm": "A0",
+      "det": "both",
+      "matches": 1542
+    },
+    {
+      "region": "west",
+      "condition": "two_rematched",
+      "arm": "A0",
+      "det": "ring",
+      "matches": 822
+    },
+    {
+      "region": "west",
+      "condition": "two_rematched",
+      "arm": "A0",
+      "det": "vote",
+      "matches": 720
+    },
+    {
+      "region": "east",
+      "condition": "grid",
+      "arm": "M",
+      "det": "both",
+      "matches": 728
+    },
+    {
+      "region": "east",
+      "condition": "grid",
+      "arm": "M",
+      "det": "ring",
+      "matches": 385
+    },
+    {
+      "region": "east",
+      "condition": "grid",
+      "arm": "M",
+      "det": "vote",
+      "matches": 343
+    },
+    {
+      "region": "east",
+      "condition": "grid",
+      "arm": "A",
+      "det": "both",
+      "matches": 941
+    },
+    {
+      "region": "east",
+      "condition": "grid",
+      "arm": "A",
+      "det": "ring",
+      "matches": 535
+    },
+    {
+      "region": "east",
+      "condition": "grid",
+      "arm": "A",
+      "det": "vote",
+      "matches": 406
+    },
+    {
+      "region": "east",
+      "condition": "grid",
+      "arm": "V",
+      "det": "both",
+      "matches": 404
+    },
+    {
+      "region": "east",
+      "condition": "grid",
+      "arm": "V",
+      "det": "ring",
+      "matches": 257
+    },
+    {
+      "region": "east",
+      "condition": "grid",
+      "arm": "V",
+      "det": "vote",
+      "matches": 147
+    },
+    {
+      "region": "east",
+      "condition": "grid",
+      "arm": "H",
+      "det": "both",
+      "matches": 811
+    },
+    {
+      "region": "east",
+      "condition": "grid",
+      "arm": "H",
+      "det": "ring",
+      "matches": 454
+    },
+    {
+      "region": "east",
+      "condition": "grid",
+      "arm": "H",
+      "det": "vote",
+      "matches": 357
+    },
+    {
+      "region": "east",
+      "condition": "grid",
+      "arm": "P",
+      "det": "both",
+      "matches": 1367
+    },
+    {
+      "region": "east",
+      "condition": "grid",
+      "arm": "P",
+      "det": "ring",
+      "matches": 722
+    },
+    {
+      "region": "east",
+      "condition": "grid",
+      "arm": "P",
+      "det": "vote",
+      "matches": 645
+    },
+    {
+      "region": "east",
+      "condition": "grid",
+      "arm": "A0",
+      "det": "both",
+      "matches": 840
+    },
+    {
+      "region": "east",
+      "condition": "grid",
+      "arm": "A0",
+      "det": "ring",
+      "matches": 453
+    },
+    {
+      "region": "east",
+      "condition": "grid",
+      "arm": "A0",
+      "det": "vote",
+      "matches": 387
+    },
+    {
+      "region": "east",
+      "condition": "one_rematched",
+      "arm": "M",
+      "det": "both",
+      "matches": 741
+    },
+    {
+      "region": "east",
+      "condition": "one_rematched",
+      "arm": "M",
+      "det": "ring",
+      "matches": 389
+    },
+    {
+      "region": "east",
+      "condition": "one_rematched",
+      "arm": "M",
+      "det": "vote",
+      "matches": 352
+    },
+    {
+      "region": "east",
+      "condition": "one_rematched",
+      "arm": "A",
+      "det": "both",
+      "matches": 967
+    },
+    {
+      "region": "east",
+      "condition": "one_rematched",
+      "arm": "A",
+      "det": "ring",
+      "matches": 538
+    },
+    {
+      "region": "east",
+      "condition": "one_rematched",
+      "arm": "A",
+      "det": "vote",
+      "matches": 429
+    },
+    {
+      "region": "east",
+      "condition": "one_rematched",
+      "arm": "V",
+      "det": "both",
+      "matches": 422
+    },
+    {
+      "region": "east",
+      "condition": "one_rematched",
+      "arm": "V",
+      "det": "ring",
+      "matches": 259
+    },
+    {
+      "region": "east",
+      "condition": "one_rematched",
+      "arm": "V",
+      "det": "vote",
+      "matches": 163
+    },
+    {
+      "region": "east",
+      "condition": "one_rematched",
+      "arm": "H",
+      "det": "both",
+      "matches": 818
+    },
+    {
+      "region": "east",
+      "condition": "one_rematched",
+      "arm": "H",
+      "det": "ring",
+      "matches": 450
+    },
+    {
+      "region": "east",
+      "condition": "one_rematched",
+      "arm": "H",
+      "det": "vote",
+      "matches": 368
+    },
+    {
+      "region": "east",
+      "condition": "one_rematched",
+      "arm": "P",
+      "det": "both",
+      "matches": 1382
+    },
+    {
+      "region": "east",
+      "condition": "one_rematched",
+      "arm": "P",
+      "det": "ring",
+      "matches": 724
+    },
+    {
+      "region": "east",
+      "condition": "one_rematched",
+      "arm": "P",
+      "det": "vote",
+      "matches": 658
+    },
+    {
+      "region": "east",
+      "condition": "one_rematched",
+      "arm": "A0",
+      "det": "both",
+      "matches": 851
+    },
+    {
+      "region": "east",
+      "condition": "one_rematched",
+      "arm": "A0",
+      "det": "ring",
+      "matches": 454
+    },
+    {
+      "region": "east",
+      "condition": "one_rematched",
+      "arm": "A0",
+      "det": "vote",
+      "matches": 397
+    },
+    {
+      "region": "east",
+      "condition": "two_rematched",
+      "arm": "M",
+      "det": "both",
+      "matches": 778
+    },
+    {
+      "region": "east",
+      "condition": "two_rematched",
+      "arm": "M",
+      "det": "ring",
+      "matches": 407
+    },
+    {
+      "region": "east",
+      "condition": "two_rematched",
+      "arm": "M",
+      "det": "vote",
+      "matches": 371
+    },
+    {
+      "region": "east",
+      "condition": "two_rematched",
+      "arm": "A",
+      "det": "both",
+      "matches": 994
+    },
+    {
+      "region": "east",
+      "condition": "two_rematched",
+      "arm": "A",
+      "det": "ring",
+      "matches": 540
+    },
+    {
+      "region": "east",
+      "condition": "two_rematched",
+      "arm": "A",
+      "det": "vote",
+      "matches": 454
+    },
+    {
+      "region": "east",
+      "condition": "two_rematched",
+      "arm": "V",
+      "det": "both",
+      "matches": 447
+    },
+    {
+      "region": "east",
+      "condition": "two_rematched",
+      "arm": "V",
+      "det": "ring",
+      "matches": 273
+    },
+    {
+      "region": "east",
+      "condition": "two_rematched",
+      "arm": "V",
+      "det": "vote",
+      "matches": 174
+    },
+    {
+      "region": "east",
+      "condition": "two_rematched",
+      "arm": "H",
+      "det": "both",
+      "matches": 856
+    },
+    {
+      "region": "east",
+      "condition": "two_rematched",
+      "arm": "H",
+      "det": "ring",
+      "matches": 463
+    },
+    {
+      "region": "east",
+      "condition": "two_rematched",
+      "arm": "H",
+      "det": "vote",
+      "matches": 393
+    },
+    {
+      "region": "east",
+      "condition": "two_rematched",
+      "arm": "P",
+      "det": "both",
+      "matches": 1403
+    },
+    {
+      "region": "east",
+      "condition": "two_rematched",
+      "arm": "P",
+      "det": "ring",
+      "matches": 730
+    },
+    {
+      "region": "east",
+      "condition": "two_rematched",
+      "arm": "P",
+      "det": "vote",
+      "matches": 673
+    },
+    {
+      "region": "east",
+      "condition": "two_rematched",
+      "arm": "A0",
+      "det": "both",
+      "matches": 890
+    },
+    {
+      "region": "east",
+      "condition": "two_rematched",
+      "arm": "A0",
+      "det": "ring",
+      "matches": 470
+    },
+    {
+      "region": "east",
+      "condition": "two_rematched",
+      "arm": "A0",
+      "det": "vote",
+      "matches": 420
+    }
+  ],
+  "sens": [
+    {
+      "region": "west",
+      "mode": "grid",
+      "arm": "M",
+      "det": "both",
+      "n": "169",
+      "hit": "59.9",
+      "correct": "57.35",
+      "pct": "33.934911243"
+    },
+    {
+      "region": "west",
+      "mode": "grid",
+      "arm": "M",
+      "det": "ring",
+      "n": "169",
+      "hit": "61.8",
+      "correct": "58.7",
+      "pct": "34.733727811"
+    },
+    {
+      "region": "west",
+      "mode": "grid",
+      "arm": "M",
+      "det": "vote",
+      "n": "169",
+      "hit": "58.0",
+      "correct": "56.0",
+      "pct": "33.136094675"
+    },
+    {
+      "region": "west",
+      "mode": "grid",
+      "arm": "A",
+      "det": "both",
+      "n": "169",
+      "hit": "77.35",
+      "correct": "73.95",
+      "pct": "43.75739645"
+    },
+    {
+      "region": "west",
+      "mode": "grid",
+      "arm": "A",
+      "det": "ring",
+      "n": "169",
+      "hit": "83.2",
+      "correct": "80.1",
+      "pct": "47.396449704"
+    },
+    {
+      "region": "west",
+      "mode": "grid",
+      "arm": "A",
+      "det": "vote",
+      "n": "169",
+      "hit": "71.5",
+      "correct": "67.8",
+      "pct": "40.118343195"
+    },
+    {
+      "region": "west",
+      "mode": "grid",
+      "arm": "V",
+      "det": "both",
+      "n": "169",
+      "hit": "36.7",
+      "correct": "35.15",
+      "pct": "20.798816568"
+    },
+    {
+      "region": "west",
+      "mode": "grid",
+      "arm": "V",
+      "det": "ring",
+      "n": "169",
+      "hit": "40.0",
+      "correct": "37.8",
+      "pct": "22.366863905"
+    },
+    {
+      "region": "west",
+      "mode": "grid",
+      "arm": "V",
+      "det": "vote",
+      "n": "169",
+      "hit": "33.4",
+      "correct": "32.5",
+      "pct": "19.230769231"
+    },
+    {
+      "region": "west",
+      "mode": "grid",
+      "arm": "P",
+      "det": "both",
+      "n": "169",
+      "hit": "106.3",
+      "correct": "99.95",
+      "pct": "59.142011834"
+    },
+    {
+      "region": "west",
+      "mode": "grid",
+      "arm": "P",
+      "det": "ring",
+      "n": "169",
+      "hit": "111.5",
+      "correct": "106.1",
+      "pct": "62.781065089"
+    },
+    {
+      "region": "west",
+      "mode": "grid",
+      "arm": "P",
+      "det": "vote",
+      "n": "169",
+      "hit": "101.1",
+      "correct": "93.8",
+      "pct": "55.50295858"
+    },
+    {
+      "region": "west",
+      "mode": "native",
+      "arm": "M",
+      "det": "both",
+      "n": "169",
+      "hit": "62.15",
+      "correct": "59.05",
+      "pct": "34.940828402"
+    },
+    {
+      "region": "west",
+      "mode": "native",
+      "arm": "M",
+      "det": "ring",
+      "n": "169",
+      "hit": "64.2",
+      "correct": "61.0",
+      "pct": "36.094674556"
+    },
+    {
+      "region": "west",
+      "mode": "native",
+      "arm": "M",
+      "det": "vote",
+      "n": "169",
+      "hit": "60.1",
+      "correct": "57.1",
+      "pct": "33.786982249"
+    },
+    {
+      "region": "west",
+      "mode": "native",
+      "arm": "A",
+      "det": "both",
+      "n": "169",
+      "hit": "79.35",
+      "correct": "75.05",
+      "pct": "44.408284024"
+    },
+    {
+      "region": "west",
+      "mode": "native",
+      "arm": "A",
+      "det": "ring",
+      "n": "169",
+      "hit": "85.2",
+      "correct": "82.1",
+      "pct": "48.579881657"
+    },
+    {
+      "region": "west",
+      "mode": "native",
+      "arm": "A",
+      "det": "vote",
+      "n": "169",
+      "hit": "73.5",
+      "correct": "68.0",
+      "pct": "40.236686391"
+    },
+    {
+      "region": "west",
+      "mode": "native",
+      "arm": "V",
+      "det": "both",
+      "n": "169",
+      "hit": "38.55",
+      "correct": "36.55",
+      "pct": "21.627218935"
+    },
+    {
+      "region": "west",
+      "mode": "native",
+      "arm": "V",
+      "det": "ring",
+      "n": "169",
+      "hit": "41.4",
+      "correct": "38.9",
+      "pct": "23.017751479"
+    },
+    {
+      "region": "west",
+      "mode": "native",
+      "arm": "V",
+      "det": "vote",
+      "n": "169",
+      "hit": "35.7",
+      "correct": "34.2",
+      "pct": "20.236686391"
+    },
+    {
+      "region": "west",
+      "mode": "native",
+      "arm": "P",
+      "det": "both",
+      "n": "169",
+      "hit": "108.45",
+      "correct": "100.15",
+      "pct": "59.26035503"
+    },
+    {
+      "region": "west",
+      "mode": "native",
+      "arm": "P",
+      "det": "ring",
+      "n": "169",
+      "hit": "112.9",
+      "correct": "107.4",
+      "pct": "63.550295858"
+    },
+    {
+      "region": "west",
+      "mode": "native",
+      "arm": "P",
+      "det": "vote",
+      "n": "169",
+      "hit": "104.0",
+      "correct": "92.9",
+      "pct": "54.970414201"
+    },
+    {
+      "region": "west",
+      "mode": "wide",
+      "arm": "M",
+      "det": "both",
+      "n": "169",
+      "hit": "64.55",
+      "correct": "60.65",
+      "pct": "35.887573964"
+    },
+    {
+      "region": "west",
+      "mode": "wide",
+      "arm": "M",
+      "det": "ring",
+      "n": "169",
+      "hit": "67.7",
+      "correct": "64.4",
+      "pct": "38.106508876"
+    },
+    {
+      "region": "west",
+      "mode": "wide",
+      "arm": "M",
+      "det": "vote",
+      "n": "169",
+      "hit": "61.4",
+      "correct": "56.9",
+      "pct": "33.668639053"
+    },
+    {
+      "region": "west",
+      "mode": "wide",
+      "arm": "A",
+      "det": "both",
+      "n": "169",
+      "hit": "80.05",
+      "correct": "74.6",
+      "pct": "44.142011834"
+    },
+    {
+      "region": "west",
+      "mode": "wide",
+      "arm": "A",
+      "det": "ring",
+      "n": "169",
+      "hit": "85.6",
+      "correct": "82.5",
+      "pct": "48.816568047"
+    },
+    {
+      "region": "west",
+      "mode": "wide",
+      "arm": "A",
+      "det": "vote",
+      "n": "169",
+      "hit": "74.5",
+      "correct": "66.7",
+      "pct": "39.467455621"
+    },
+    {
+      "region": "west",
+      "mode": "wide",
+      "arm": "V",
+      "det": "both",
+      "n": "169",
+      "hit": "41.75",
+      "correct": "38.75",
+      "pct": "22.928994083"
+    },
+    {
+      "region": "west",
+      "mode": "wide",
+      "arm": "V",
+      "det": "ring",
+      "n": "169",
+      "hit": "44.2",
+      "correct": "41.3",
+      "pct": "24.437869822"
+    },
+    {
+      "region": "west",
+      "mode": "wide",
+      "arm": "V",
+      "det": "vote",
+      "n": "169",
+      "hit": "39.3",
+      "correct": "36.2",
+      "pct": "21.420118343"
+    },
+    {
+      "region": "west",
+      "mode": "wide",
+      "arm": "P",
+      "det": "both",
+      "n": "169",
+      "hit": "109.6",
+      "correct": "103.6",
+      "pct": "61.301775148"
+    },
+    {
+      "region": "west",
+      "mode": "wide",
+      "arm": "P",
+      "det": "ring",
+      "n": "169",
+      "hit": "113.4",
+      "correct": "107.9",
+      "pct": "63.846153846"
+    },
+    {
+      "region": "west",
+      "mode": "wide",
+      "arm": "P",
+      "det": "vote",
+      "n": "169",
+      "hit": "105.8",
+      "correct": "99.3",
+      "pct": "58.75739645"
+    },
+    {
+      "region": "east",
+      "mode": "grid",
+      "arm": "M",
+      "det": "both",
+      "n": "106",
+      "hit": "36.4",
+      "correct": "33.25",
+      "pct": "31.367924528"
+    },
+    {
+      "region": "east",
+      "mode": "grid",
+      "arm": "M",
+      "det": "ring",
+      "n": "106",
+      "hit": "38.5",
+      "correct": "34.5",
+      "pct": "32.547169811"
+    },
+    {
+      "region": "east",
+      "mode": "grid",
+      "arm": "M",
+      "det": "vote",
+      "n": "106",
+      "hit": "34.3",
+      "correct": "32.0",
+      "pct": "30.188679245"
+    },
+    {
+      "region": "east",
+      "mode": "grid",
+      "arm": "A",
+      "det": "both",
+      "n": "106",
+      "hit": "47.05",
+      "correct": "44.15",
+      "pct": "41.650943396"
+    },
+    {
+      "region": "east",
+      "mode": "grid",
+      "arm": "A",
+      "det": "ring",
+      "n": "106",
+      "hit": "53.5",
+      "correct": "50.1",
+      "pct": "47.264150943"
+    },
+    {
+      "region": "east",
+      "mode": "grid",
+      "arm": "A",
+      "det": "vote",
+      "n": "106",
+      "hit": "40.6",
+      "correct": "38.2",
+      "pct": "36.037735849"
+    },
+    {
+      "region": "east",
+      "mode": "grid",
+      "arm": "V",
+      "det": "both",
+      "n": "106",
+      "hit": "20.2",
+      "correct": "18.7",
+      "pct": "17.641509434"
+    },
+    {
+      "region": "east",
+      "mode": "grid",
+      "arm": "V",
+      "det": "ring",
+      "n": "106",
+      "hit": "25.7",
+      "correct": "23.9",
+      "pct": "22.547169811"
+    },
+    {
+      "region": "east",
+      "mode": "grid",
+      "arm": "V",
+      "det": "vote",
+      "n": "106",
+      "hit": "14.7",
+      "correct": "13.5",
+      "pct": "12.735849057"
+    },
+    {
+      "region": "east",
+      "mode": "grid",
+      "arm": "P",
+      "det": "both",
+      "n": "106",
+      "hit": "68.35",
+      "correct": "64.35",
+      "pct": "60.70754717"
+    },
+    {
+      "region": "east",
+      "mode": "grid",
+      "arm": "P",
+      "det": "ring",
+      "n": "106",
+      "hit": "72.2",
+      "correct": "69.7",
+      "pct": "65.754716981"
+    },
+    {
+      "region": "east",
+      "mode": "grid",
+      "arm": "P",
+      "det": "vote",
+      "n": "106",
+      "hit": "64.5",
+      "correct": "59.0",
+      "pct": "55.660377358"
+    },
+    {
+      "region": "east",
+      "mode": "native",
+      "arm": "M",
+      "det": "both",
+      "n": "106",
+      "hit": "37.05",
+      "correct": "33.4",
+      "pct": "31.509433962"
+    },
+    {
+      "region": "east",
+      "mode": "native",
+      "arm": "M",
+      "det": "ring",
+      "n": "106",
+      "hit": "38.9",
+      "correct": "34.9",
+      "pct": "32.924528302"
+    },
+    {
+      "region": "east",
+      "mode": "native",
+      "arm": "M",
+      "det": "vote",
+      "n": "106",
+      "hit": "35.2",
+      "correct": "31.9",
+      "pct": "30.094339623"
+    },
+    {
+      "region": "east",
+      "mode": "native",
+      "arm": "A",
+      "det": "both",
+      "n": "106",
+      "hit": "48.35",
+      "correct": "44.7",
+      "pct": "42.169811321"
+    },
+    {
+      "region": "east",
+      "mode": "native",
+      "arm": "A",
+      "det": "ring",
+      "n": "106",
+      "hit": "53.8",
+      "correct": "50.4",
+      "pct": "47.547169811"
+    },
+    {
+      "region": "east",
+      "mode": "native",
+      "arm": "A",
+      "det": "vote",
+      "n": "106",
+      "hit": "42.9",
+      "correct": "39.0",
+      "pct": "36.79245283"
+    },
+    {
+      "region": "east",
+      "mode": "native",
+      "arm": "V",
+      "det": "both",
+      "n": "106",
+      "hit": "21.1",
+      "correct": "18.95",
+      "pct": "17.877358491"
+    },
+    {
+      "region": "east",
+      "mode": "native",
+      "arm": "V",
+      "det": "ring",
+      "n": "106",
+      "hit": "25.9",
+      "correct": "24.1",
+      "pct": "22.735849057"
+    },
+    {
+      "region": "east",
+      "mode": "native",
+      "arm": "V",
+      "det": "vote",
+      "n": "106",
+      "hit": "16.3",
+      "correct": "13.8",
+      "pct": "13.018867925"
+    },
+    {
+      "region": "east",
+      "mode": "native",
+      "arm": "P",
+      "det": "both",
+      "n": "106",
+      "hit": "69.1",
+      "correct": "64.65",
+      "pct": "60.990566038"
+    },
+    {
+      "region": "east",
+      "mode": "native",
+      "arm": "P",
+      "det": "ring",
+      "n": "106",
+      "hit": "72.4",
+      "correct": "69.9",
+      "pct": "65.943396226"
+    },
+    {
+      "region": "east",
+      "mode": "native",
+      "arm": "P",
+      "det": "vote",
+      "n": "106",
+      "hit": "65.8",
+      "correct": "59.4",
+      "pct": "56.037735849"
+    },
+    {
+      "region": "east",
+      "mode": "wide",
+      "arm": "M",
+      "det": "both",
+      "n": "106",
+      "hit": "38.9",
+      "correct": "35.0",
+      "pct": "33.018867925"
+    },
+    {
+      "region": "east",
+      "mode": "wide",
+      "arm": "M",
+      "det": "ring",
+      "n": "106",
+      "hit": "40.7",
+      "correct": "36.4",
+      "pct": "34.339622642"
+    },
+    {
+      "region": "east",
+      "mode": "wide",
+      "arm": "M",
+      "det": "vote",
+      "n": "106",
+      "hit": "37.1",
+      "correct": "33.6",
+      "pct": "31.698113208"
+    },
+    {
+      "region": "east",
+      "mode": "wide",
+      "arm": "A",
+      "det": "both",
+      "n": "106",
+      "hit": "49.7",
+      "correct": "45.5",
+      "pct": "42.924528302"
+    },
+    {
+      "region": "east",
+      "mode": "wide",
+      "arm": "A",
+      "det": "ring",
+      "n": "106",
+      "hit": "54.0",
+      "correct": "50.6",
+      "pct": "47.735849057"
+    },
+    {
+      "region": "east",
+      "mode": "wide",
+      "arm": "A",
+      "det": "vote",
+      "n": "106",
+      "hit": "45.4",
+      "correct": "40.4",
+      "pct": "38.113207547"
+    },
+    {
+      "region": "east",
+      "mode": "wide",
+      "arm": "V",
+      "det": "both",
+      "n": "106",
+      "hit": "22.35",
+      "correct": "20.25",
+      "pct": "19.103773585"
+    },
+    {
+      "region": "east",
+      "mode": "wide",
+      "arm": "V",
+      "det": "ring",
+      "n": "106",
+      "hit": "27.3",
+      "correct": "25.6",
+      "pct": "24.150943396"
+    },
+    {
+      "region": "east",
+      "mode": "wide",
+      "arm": "V",
+      "det": "vote",
+      "n": "106",
+      "hit": "17.4",
+      "correct": "14.9",
+      "pct": "14.056603774"
+    },
+    {
+      "region": "east",
+      "mode": "wide",
+      "arm": "P",
+      "det": "both",
+      "n": "106",
+      "hit": "70.15",
+      "correct": "67.4",
+      "pct": "63.58490566"
+    },
+    {
+      "region": "east",
+      "mode": "wide",
+      "arm": "P",
+      "det": "ring",
+      "n": "106",
+      "hit": "73.0",
+      "correct": "70.3",
+      "pct": "66.320754717"
+    },
+    {
+      "region": "east",
+      "mode": "wide",
+      "arm": "P",
+      "det": "vote",
+      "n": "106",
+      "hit": "67.3",
+      "correct": "64.5",
+      "pct": "60.849056604"
+    }
+  ]
+}

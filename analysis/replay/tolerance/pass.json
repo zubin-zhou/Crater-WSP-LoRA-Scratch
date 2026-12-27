@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "time": "2026-12-26T15:20:15+08:00",
+  "checks": {
+    "levels": 12,
+    "ledger": 12,
+    "contributions": 56,
+    "cells": 56,
+    "gain": 56,
+    "joint": 10,
+    "bands": 10
+  },
+  "plan": "a6d4d2619ac0a70d162fdf77b290c203a03751288bb54c1eede54db770557907",
+  "prior": "54478b89b24bd25acfd5a03bdeff5112f526dcc47b832482b9c96bb18706ded6",
+  "solver": "db639b4d94458604698628272a8d03ab51bed48571039ecd4dbedbb64a0f761b",
+  "blocks": "a15b4879568e5df52841bd80462ce83ff1c6b7d061a9fb4df44d258ea1303d19",
+  "checked": {
+    "plan.md": "a6d4d2619ac0a70d162fdf77b290c203a03751288bb54c1eede54db770557907",
+    "before.json": "6fb7d6a9a7719e33d220b927c3f7cc8d5e450b559affc4e9e7a9a6b1762bdd44",
+    "replay.py": "83e980bc180952423bfb56f442e1cc1227ef5459298e6df492a7f49dabe74757",
+    "replay25.exit.json": "43a573fbd59f1921a0ad80dfbb484e2169b95630454cad6390aa0a21e9229c2f",
+    "graph25.json": "e962759c382fd86bc8fbf19c9f165e32612bc7bbd78d5dfbaf30dc3a7c6be168",
+    "replay25.log": "3a2062e0f8313ea157875f5f04ba0583fc3ba48b7d54de62f56e8be6b0b0f707"
+  }
+}

@@ -1,0 +1,7 @@
+region,policy,decisions,changed_correct,positive,reverse,all_events,same_as_both
+east,center,80,0,0,0,0,21
+east,diameter,80,0,14,1,19,40
+east,both,80,0,14,1,19,40
+west,center,240,0,0,1,2,100
+west,diameter,240,0,9,8,22,120
+west,both,240,0,9,8,22,120

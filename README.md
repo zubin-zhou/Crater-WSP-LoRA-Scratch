@@ -1,45 +1,55 @@
-# AI4PS · Choosing Models for Planetary Crater Surveys
+<h1 align="center">AI4PS</h1>
+<p align="center"><strong>Weight-Space Editing, LoRA or Training from Scratch?<br>How Model Choice Shapes Planetary Crater Counts</strong></p>
+<p align="center">
+  <a href="https://github.com/zubin-zhou/AI4PS/raw/refs/heads/main/kits/AI4PS-Quickstart.zip"><strong>Quickstart ZIP</strong></a> &nbsp;·&nbsp;
+  <a href="#reproduce-the-results">Run locally</a> &nbsp;·&nbsp;
+  <a href="docs/guide.md">Experiment guide</a> &nbsp;·&nbsp;
+  <a href="https://github.com/zubin-zhou/AI4PS/archive/refs/heads/main.zip">Full ZIP</a>
+</p>
+<p align="center">Moon &nbsp;·&nbsp; Mars &nbsp;·&nbsp; Mercury &nbsp;·&nbsp; Ceres<br>4 planetary bodies &nbsp; / &nbsp; 2 CNNs &nbsp; / &nbsp; 2 vision transformers</p>
 
-**When Pixel Overlap Misses the Value of Weight Reuse**
+**Which training strategy recovers more craters in the right size bin when a survey team can inspect only a fixed number of candidates?**
 
-Zhibin Zhou, Yunlong Li, Yanjie Fu and Ziming Zou
+![Eastern Mars. Scratch comes closest to the catalog share of large craters but retains only 5.50 of 31 per list, compared with 11.50 for selected LoRA.](docs/overview.png)
 
-Which model puts more known craters on a limited inspection list? This companion package recovers the paper's main point estimates from 960 survey records across the Moon, Mars, Mercury and Ceres. A separate experiment evaluates reasoning language model proposals on four Mars classification tasks.
+On eastern Mars, training from scratch gets close to the catalog fraction of large craters (28.22% vs 29.25%). Yet it keeps only **5.50 of 31** large sites per list. Tracing the same sites across routes reveals which craters went missing and which crossed the 20 km boundary.
 
-## Run in under a minute
+## Reproduce the results
 
-Use Python 3.9 or newer. The script needs only the standard library and runs offline.
+**Quickstart** · Download the [small ZIP](https://github.com/zubin-zhou/AI4PS/raw/refs/heads/main/kits/AI4PS-Quickstart.zip), extract it, and open a terminal next to `reproduce.py`. Python 3.9+ is enough. No packages, GPU, account or network connection are needed after extraction.
 
-```sh
-git clone https://github.com/zubin-zhou/AI4PS.git
-cd AI4PS
+```bash
 python reproduce.py
 ```
 
-### Check your output
+On Windows, `py reproduce.py` also works. On macOS or Linux, try `python3`. The command checks three CSV files and prints the comparisons below. Its last line should read
 
-Mean catalog recall differences in percentage points at the main candidate limit, with equal weight per body.
+```text
+LoRA vs WSE: +4.40 large sites/list = +3.15 net recoveries +1.25 net size corrections
+```
 
-| Region | Input | Single-source LoRA minus retraining | Three-source LoRA minus analytic WSE |
-|---|---|---:|---:|
-| Original | Elevation | +4.80 | +5.68 |
-| Original | Grayscale | +9.25 | +5.49 |
-| West | Elevation | +4.33 | +5.57 |
-| West | Grayscale | +8.02 | +6.50 |
+| Question | What to inspect | Open the records |
+|:--|:--|:--|
+| **Q1** When does each route lead? | Compare 12 and 96 fitting tiles. A screened single donor leads on grayscale at 12. At 96, selected LoRA and scratch both surpass all five CNN edits on average. | [Four-body results](data/cnn.csv) |
+| **Q2** Which training choices drive the gap? | Hold full updates fixed. Pretraining adds 19.01 to 38.88 recall points on the Moon and western Mars across two ViTs. | [Initialization controls](data/vit.csv) |
+| **Q3** Which craters enter the size distribution? | Follow 275 complete sites across 20 paired lists per strip. Use `python reproduce.py --strip both` for both regions. | [5,500 paired records](data/sites.csv) |
 
-## Follow the three questions
+### Full statistical replay
 
-1. **When does reuse pay?** [Surveys](data/surveys.csv) and [preparation costs](data/cost.csv) support Table 2. Each run uses 32 labeled target tiles. S trains from scratch. L averages scores over three possible single donors. W fits an analytic readout after averaging three donors and refreshing normalization. G continues from that average with LoRA. Ready assumes trained donors. First use adds serial donor training. Neither includes human review.
-2. **When do rankings change?** Compare pixel IoU with hits divided by eligible centers. [Mercury elevation](data/mercury.csv) groups reference craters after matching a single list per run. W leads overall, G leads in the largest bin. This post hoc split cannot establish a switching threshold.
-3. **Can an rLLM improve selection?** [Session differences](data/selection.csv) reconstruct Table 6. The best attainable gain minus the change in calibration loss gives the gain after selection. Refit uses the same six proposals. These sessions concern classification only.
+Download the [full repository](https://github.com/zubin-zhou/AI4PS/archive/refs/heads/main.zip) and extract it, or clone it with Git. In the repository root, use a fresh Python 3.9–3.12 environment.
 
-## Data conventions
+```bash
+python -m pip install -r requirements.txt
+python reproduce.py --full
+```
 
-- H and P denote elevation and grayscale. R and U denote a residual network and U-Net. Lunar and mola identify the Moon and Mars. Each architecture has five training draws. Source is populated for L. Missing IoU entries are unavailable in the released summaries.
-- Eligible, cap, listed and hits count reference centers, allowed candidates, submitted candidates and matches. IoU and recall use percent. Both center and diameter errors must be within 25% of reference diameter. Diameter bins start at 0, 64 and 128 nominal pixels.
-- Cost fields ready, first, query100 and extract_cpu_s use seconds. Labels and sources count historical masks and models. Remaining counts are survey averages.
-- Selection fields mean4, reachable, loss and actual give proposal minus control differences in score points for average candidate, best with fallback, selection loss and calibrated pick.
+The full run checks manuscript values against stored experimental outputs, reruns paired analyses and verifies that the three quickstart exports agree byte for byte. It works in a temporary directory. The final line is `PASS  Full replay and all three quickstart exports agree.`
 
-## Scope
+**Scope** · This release supports statistical reproduction from archived records. Model fitting, raw imagery, weights, and new GPU measurements are outside the replay. Full fine-tuning is an initialization and resource control. See the [guide](docs/guide.md) for denominators, data providers, matching assumptions and table coverage.
 
-These development regions share fitted models and products. The results measure recovery of catalog entries. New discoveries require geological verification. This release supports point-estimate checks only. It excludes training, raw imagery, annotations, checkpoints, private sessions and resampling inputs for confidence intervals. See the manuscript appendices for data providers and fitting procedures.
+<details>
+<summary>Version and earlier experiments</summary>
+
+This release accompanies manuscript revision 44. Record the Git commit when reporting results. The [earlier 960-record study](legacy/) uses a different protocol. Its command is `python legacy/reproduce.py`. Keep its results separate from this release.
+
+</details>

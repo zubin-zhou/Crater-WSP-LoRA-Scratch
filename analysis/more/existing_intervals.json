@@ -1,0 +1,46 @@
+{
+  "original60_pp": {
+    "mean": "14.193548387096772",
+    "low": "6.335646945890411",
+    "high": "22.051449828303134"
+  },
+  "sizes80_pp": [
+    {
+      "family": "sizes",
+      "region": "east",
+      "model": "d3",
+      "contrast": "A-H",
+      "metric": "correct_large",
+      "estimate": "12.903225806451612",
+      "lo": "-0.10025525867299301",
+      "hi": "25.90670687157622",
+      "sd": "3.0956824363289397",
+      "retained": "10000"
+    },
+    {
+      "family": "sizes",
+      "region": "east",
+      "model": "d3",
+      "contrast": "A-M",
+      "metric": "correct_large",
+      "estimate": "14.193548387096774",
+      "lo": "4.572721297708215",
+      "hi": "23.81437547648533",
+      "sd": "2.290388650117394",
+      "retained": "10000"
+    }
+  ],
+  "count96_sites": [
+    {
+      "region": "east",
+      "group": "upper",
+      "pair": "A-M",
+      "quantity": "G_base",
+      "tol": "25",
+      "estimate": "4.4",
+      "sd": "1.6456194529036854",
+      "low": "-1.518469184057845",
+      "high": "10.318469184057847"
+    }
+  ]
+}

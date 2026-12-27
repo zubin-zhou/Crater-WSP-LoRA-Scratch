@@ -1,0 +1,44 @@
+{
+  "fixed": {
+    "size": 120,
+    "active": 120,
+    "critical": 3.447415335488532,
+    "retained": 10000
+  },
+  "interaction": {
+    "size": 18,
+    "active": 18,
+    "critical": 2.8932600473713,
+    "retained": 10000
+  },
+  "change": {
+    "size": 80,
+    "active": 80,
+    "critical": 3.723931703258407,
+    "retained": 10000
+  },
+  "components": {
+    "size": 240,
+    "active": 238,
+    "critical": 4.797903485987708,
+    "retained": 10000
+  },
+  "four": {
+    "size": 40,
+    "active": 40,
+    "critical": 3.2587675648119694,
+    "retained": 10000
+  },
+  "endpoints": {
+    "size": 240,
+    "active": 240,
+    "critical": 3.6027872065098183,
+    "retained": 10000
+  },
+  "interaction_bounds": {
+    "size": 36,
+    "active": 36,
+    "critical": 3.099904300415534,
+    "retained": 10000
+  }
+}

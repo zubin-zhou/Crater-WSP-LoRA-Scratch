@@ -1,0 +1,41 @@
+lunar 563 distinct support tiles sampled. No nominal footprint overlaps.
+mola 377 distinct support tiles sampled. No nominal footprint overlaps.
+mercury 542 distinct support tiles sampled. No nominal footprint overlaps.
+ceres 446 distinct support tiles sampled. No nominal footprint overlaps.
+primary              60 contrasts  10000 draws  multiplier 3.229546
+mechanism            48 contrasts  10000 draws  multiplier 3.247421
+secondary            30 contrasts  10000 draws  multiplier 3.125366
+head                 18 contrasts  10000 draws  multiplier 2.910874
+levels               16 contrasts  10000 draws  multiplier 2.943569
+gaps                 30 contrasts  10000 draws  multiplier 3.155431
+interaction          20 contrasts  10000 draws  multiplier 3.005323
+bycap                36 contrasts  10000 draws  multiplier 3.080144
+init                  4 contrasts  10000 draws  multiplier 2.490322
+controls             24 contrasts  10000 draws  multiplier 2.883529
+east                  8 contrasts  10000 draws  multiplier 2.679781
+source               36 contrasts  10000 draws  multiplier 3.203120
+correct              60 contrasts  10000 draws  multiplier 3.440305
+full                 24 contrasts  10000 draws  multiplier 3.138943
+boundary             38 contrasts   9965 draws  multiplier 3.736490
+Validated 850 rows against frozen targets.
+Table 4, scratch minus mean, pp. Values are estimates and simultaneous 95% limits.
+gaps/mola/CNN/V-M +20.38 +13.96 +26.79
+gaps/mola/d3/V-M -10.64 -20.97 -0.31
+gaps/mola/momo/V-M -9.23 -13.91 -4.54
+gaps/lunar/CNN/V-M +18.53 +11.91 +25.15
+gaps/lunar/d3/V-M -12.98 -20.03 -5.93
+gaps/lunar/momo/V-M -8.93 -13.88 -3.98
+Written recomputed.csv
+Q1/mola/d3/vs-CNN/A +0.86 pp
+Q1/mola/d3/vs-CNN/V -19.89 pp
+Q1/mola/d3/vs-CNN/A-V +20.76 pp
+Q3/east/d3/A/matched-large +13.25 sites per list
+Q3/east/d3/A/cross-down +1.75 sites per list
+Q3/east/d3/A/correct-large +11.50 sites per list
+Q3/east/d3/A/cross-up +1.15 sites per list
+Q3/east/d3/A/fitted-large-among-matches +12.65 sites per list
+Q3/east/d3/A-M/extra-matches +3.60 sites per list
+Q3/east/d3/A-M/fewer-down +0.80 sites per list
+Q3/east/d3/A-M/extra-correct +4.40 sites per list
+1418 1418 1418
+OK

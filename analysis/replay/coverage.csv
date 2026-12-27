@@ -1,0 +1,38 @@
+item,topic,source,analysis,replay_keys,extent
+T1,Survey geometry,study133/layout.json,splits.py + collect.py,geometry,Grid and spherical area rebuilt internally. Bundle provides geometry summaries and window edges.
+T2,Routes and controls,study193/plan.md + study216/target_protocol.md + study224/plan.md,fit193a.py + study217/run.py + study224/run.py,text,Method definitions checked. No estimate.
+T3,Four-body CNN endpoints,study189/190/193/194 checked hit vectors,study193/summary.py all,multi primary mechanism secondary,Recomputed from grouped hits across three caps. Subtract unrounded means.
+T4,Matched surveys,study223/verified.json + study223/levels_delta.csv + review226/caps.csv,study223/match.py + audit.py,matched gaps interaction levels bycap,Recomputed points and limits. Main estimates pool three caps.
+T5,Starting weights,study224/locked.json + scores,study224/analyse.py,start init,Recomputed points and four primary limits.
+T6,Source and update on the same surveys,study223/gaps.csv + study223/pretrained.csv,study223/audit.py + controls.py,gaps source,Head versus mean and LoRA versus head use the same 30 contrasts as Table 4. Source checks use a separate family of 36.
+T7,Correct-bin recall,study227/mars_groups.csv,study227/stats.py,bins counts correct,Recomputed from block counts after the full assignment. CNN mean uses ridge.
+T8,Grid resolution and sources,study61/design.json + study133/layout.json,layout61.py + splits.py,geometry footprints.csv,Resolution and counts checked. External product terms are separate.
+T9,Budget interactions,study198/checked + study194/checked,study198/analyse.py,head,Recomputed standard-cap family of 18.
+T10,Short schedule,study205/audit.csv,study205/analyse.py,rep/schedule,Run-level means. Ridge uses the 256-step exposure weights.
+T11,Strong controls,study224/secondary.csv + east.csv,study224/analyse.py,controls east,Recomputed two families.
+T12,Timing and break-even,study167/routes.csv + study168/matched.csv,study168/analysis.py + check.py,cost,Means and integer thresholds recalculated from matched records. No new timing.
+T13,Ceres 24+8,study190/audit.csv,study190/analyse.py,rep/terrain,Ten rows per condition. Retains the small positive flip fraction.
+T14,Diameter errors and crossing,study227/mars_groups.csv,study227/stats.py,bins,Block sums divided by list exposures or matches. Up and Down use distinct denominators.
+T15,Complete sites by size,study197/rates.csv + levels.csv,study197/mars.py,rep/size,Archived summaries compared. At 96 tiles A and V also checked against assignments.
+T16,Full versus LoRA by size,review229/full.csv,study227/pair.py,full,24 contrasts re-estimated. Limits differ from Figure 5 because the endpoint changes.
+T17,Site counts per list,review229/counts.csv,study227/pair.py,counts,Recomputed for each size. All four arms.
+T18,Paired all-size outcomes,study233 blocks,statistics233.py,paired/effects + common,104 numerical entries including shared counts and four intervals per row.
+T19,Diameter and assignment bounds,study234 blocks,statistics234.py,bounds/bounds + effects,72 numerical entries with minimum endpoint lower limits.
+T20,Large sites retained,study234 blocks,statistics234.py,bounds/transitions,54 numerical entries with separate bounds for each contribution.
+T21,Five large-site counts and A-M bounds,tolerance/graph*.json,tolerance/reproduce.py + check36.py,levels + contrasts,Two strips at both tolerances. 
+T22,Crossing opportunity,tolerance/ref.json + graphs,tolerance/reproduce.py + check36.py + check_eligibility.py,contrasts,Marginal eligibility on the actual template grid. Same sites at both tolerances.
+T23,Fixed western list,stages/blocks.npz,stages/recheck.py + check36.py,tests45,45 paired contrasts. Simultaneous limits regenerated.
+T24,Eastern proposal breakdown,stages/direct.json + joint.json,stages/recheck.py + check36.py,ledger,Large proposals partitioned by assignment. Correct counts tied to Table 21.
+T25,Single-rule sensitivity,diagnostics/graphs + flags,diagnostics/audit.py + verify.py,bounds,Fixed eligibility under original diameter tolerance. Four scoring rules.
+T26,Five paired comparisons,diagnostics/graph25.json,diagnostics/audit.py + verify.py,bounds,Net recovery and correction for the three routes and two full-tuning controls.
+T27,Composition of the matched sample,diagnostics/graph25.json,diagnostics/verify.py + tables37.py,composition + inventory,Pooled counts and attainable ratios across maximum matchings.
+F1,Three routes and two explanations,tolerance/levels.csv + diagnostics/bounds.csv,artwork/counts.py,levels + bounds,Eastern means and two splits at the original 25% rule.
+F2,Changes across systems,inputs.npz,replay.py + artwork/measures.py,levels,Paired system changes and simultaneous limits.
+F3,Eligibility near the cut,tolerance/ref.json,artwork/measures.py + check_eligibility.py,crossing_sites,Upper endpoint from template grid and matching rule.
+F4,Site transitions and attainable ranges,study234 blocks,retention.py,bounds/transitions + bounds,9 cells plus 12 point and range triples checked on the original vector artwork.
+F5,Effect of the matching rule and site selection,diagnostics/graphs + flags,artwork/counts.py,bounds + composition,Four attainable ranges for two eastern craters. The right panel pools complete matches across 20 lists per route.
+F6,Mercury example,paper228/mercury.json + study227/assignments,study227/mercury.py + replay.py,case,Two F hits and zero G hits checked internally. Ranks come from the archived receipt. Image in article source only.
+F7,Branch control,study207/208 audit.csv and intervals.csv,study207/analyse.py + study208/analyse.py,rep/branches,Six means re-averaged. Printed differences and limits checked against original analyses.
+F8,Hit only by size,study223/size_gaps.csv + study224/posthoc224.csv,study223/audit.py + study224/size.py,bins,Point differences calculated from hit counts. 28 vector bars checked against archived limits.
+F9,Route contrasts,study227/paired60.csv,study227/stats.py,correct,60 comparisons re-estimated. 20 vector bars. Western CNN A-V is shared.
+F10,Terrain controls,study190/intervals.csv,study190/analyse.py,rep/terrain,Points re-averaged. Archived limits and 16 vector bars checked.

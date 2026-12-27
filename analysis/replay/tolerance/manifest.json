@@ -1,0 +1,32 @@
+{
+  "time": "2026-12-26T15:24:32+08:00",
+  "paper": "23996c9b67aeeccee2c121f936b266320b20d7c9b0e644cf2fded706297e9e4e",
+  "files": {
+    "pass.json": "232f6b75fd9684c39208fc3ac89672c897d87e13fa089acfaf377bda7cdef86e",
+    "graph25.json": "e962759c382fd86bc8fbf19c9f165e32612bc7bbd78d5dfbaf30dc3a7c6be168",
+    "graph20.json": "5b0fedca5f6304b4a13ad5d1c5ff650f485f335c54afddd982fe44743c80066e",
+    "ref.json": "3f436205d60b2b64f9fd28d9b5d363de104aa5ffe9bf57188bdbfe2417d836b9",
+    "solve.py": "db639b4d94458604698628272a8d03ab51bed48571039ecd4dbedbb64a0f761b",
+    "verify.py": "68c82101ffd88d879bdde14fdbfd5596bc5b10dd4ea053cda22bcd14d96fe232",
+    "trace.py": "8105bbe220099e754986a3bb4d73a61c0d93b6276879f1c51e98b3a6617ffcc2",
+    "statistics.py": "160532433679432b988b1d7f2c4f5b77837d2590b9a90b6818d4bbe828f0b8fa",
+    "reproduce.py": "d7418bcc05fa2eb0f4047da65e5244b505e6bea8650918e6dce19a49eb2fe988",
+    "blocks25.npz": "a15b4879568e5df52841bd80462ce83ff1c6b7d061a9fb4df44d258ea1303d19",
+    "blocks20.npz": "78c58162400784aac6f113c2e236b255786cb5bd701fce6511ca05ff44a1551a",
+    "bands.csv": "7a710d6ddca54af361e49afaa868ddf20918f1c230c0a1f58d00a487b59adfe8",
+    "contrasts.csv": "8be54a354474a51b94ded74053d6e424012e6c391ab904ebdb95043b0d6ae43e",
+    "deletions.csv": "282d1e9e1208c858db28aafbeb79be50dd3ff4ec34cad232c73d50609d2af146",
+    "intervals96.csv": "33125b86bc5c165e95969d60e9e53d465cac687e7b0547dd44b560731c286f69",
+    "levels.csv": "c452fc960e1f2955d132128468c805cbb4cd25ea3f06f86268b40809f8755bc1",
+    "opportunity.csv": "91069f072c45afb2adcd08e57a4b30e2a8e203fb44c5be10cbce89c6c07664bc",
+    "opportunity_events.csv": "af0349e97cd8b94517e75b042fd537f4a737642ffcdc13a5b6d4d1514b71a88a",
+    "relabel.csv": "65c919593a203f33390693212a694e13299496f9d9154c5fb7fd7ee5a5beca84",
+    "sites.csv": "b6bed986c04a9fe61a91a0038afc7e9b2644d50c303e342ed24baa28a5e83508",
+    "transitions.csv": "a582a048adea59dc45317d9832b7dafb0860be44269a9c53447982c333bb1031"
+  },
+  "prior": "54478b89b24bd25acfd5a03bdeff5112f526dcc47b832482b9c96bb18706ded6",
+  "receipt": "55a384b0bd6ae0e9dbed92262196cb41c775f5bb525a2b4b7f49cf3ace1e3e37",
+  "source": "83e980bc180952423bfb56f442e1cc1227ef5459298e6df492a7f49dabe74757",
+  "bootstrap": "fixed list counts, seed 237, 96 simultaneous diagnostics, 10000 replicates",
+  "data": "post-review, existing strips only"
+}

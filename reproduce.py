@@ -1,68 +1,96 @@
-"""Recompute point estimates from the released survey and selection records."""
+"""Reproduce the three comparisons from local AI4PS records."""
+import argparse
 import csv
+import hashlib
+import shutil
+import subprocess
+import sys
+import tempfile
 from pathlib import Path
 from statistics import mean
-from math import isclose
 
-DATA = Path(__file__).resolve().parent / "data"
+ROOT = Path(__file__).resolve().parent
 
 
-def read(name):
-    with (DATA / (name + ".csv")).open(encoding="utf8", newline="") as stream:
+def rows(name):
+    with (ROOT / "data" / name).open(encoding="utf-8-sig", newline="") as stream:
         return list(csv.DictReader(stream))
 
 
-def select(records, **keys):
-    return [r for r in records if all(r[k] == v for k, v in keys.items())]
+def compare():
+    print("Q1  CNN recall (%) | grayscale, equal weight per body")
+    print("tiles   mean WSE   anchored D   LoRA   scratch   ridge control")
+    for n in ("12", "96"):
+        group = [r for r in rows("cnn.csv") if r["fit_tiles"] == n
+                 and r["modality_H_elevation_P_gray"] == "P"]
+        values = [mean(float(r[k + "_recall_pct"]) for r in group) for k in "WDAVB"]
+        print(f"{n:>5}   {values[0]:8.2f}   {values[1]:10.2f}   {values[2]:5.2f}"
+              f"   {values[3]:7.2f}   {values[4]:13.2f}")
+    print("\nQ2  Pretrained minus random initialization (pp) | same full updates")
+    for r in rows("vit.csv"):
+        if r["region"] in ("Moon", "Mars_W"):
+            model = {"d3": "DINOv3", "momo": "MOMO"}[r["model"]]
+            print(f'{r["region"]:7} {model:7} {float(r["P"]) - float(r["V"]):+6.2f}')
 
 
-def recall(records, method):
-    return mean(100 * int(r["hits"]) / int(r["eligible"])
-                for r in select(records, method=method))
+def survey(strip):
+    group = [r for r in rows("sites.csv") if r["strip"] == strip]
+    lists = len({(r["draw"], r["split"], r["detector"]) for r in group})
+    large = [r for r in group if float(r["catalog_km"]) >= 20]
+
+    def status(r, arm):
+        if not r[arm]:
+            return "miss"
+        return "large" if float(r[arm]) >= 20 else "small"
+
+    print(f"\nQ3  Mars {strip} | DINOv3, {lists} lists, complete sites, 20 km cut")
+    print(f"Catalog: {len(large)//lists}/{len(group)//lists} large ({len(large)/len(group):.2%})")
+    print("route     correct bin    large among hits    true large retained/list")
+    for arm in ("wse", "lora", "scratch", "full"):
+        hits = [r for r in group if r[arm]]
+        upper = sum(status(r, arm) == "large" for r in hits)
+        kept = sum(status(r, arm) == "large" for r in large)
+        correct = sum((float(r["catalog_km"]) >= 20) == (status(r, arm) == "large") for r in hits)
+        print(f"{arm:8}  {correct/len(group):10.2%}  {upper/len(hits):17.2%}  {kept/lists:25.2f}")
+
+    def net(before):
+        return sum(int(status(r, "wse") == before and status(r, "lora") == "large")
+                   - int(status(r, "lora") == before and status(r, "wse") == "large")
+                   for r in large) / lists
+
+    recovery, correction = net("miss"), net("small")
+    print(f"LoRA vs WSE: {recovery+correction:+.2f} large sites/list"
+          f" = {recovery:+.2f} net recoveries {correction:+.2f} net size corrections")
 
 
-def main():
-    rows = read("surveys")
-    assert len(rows) == 960
-    assert all(0 <= int(r["hits"]) <= min(int(r["eligible"]), int(r["listed"]))
-               and int(r["listed"]) <= int(r["cap"]) for r in rows)
-    print("Region   Map       S       L       W       G     L-S     G-W")
-    for region in ("original", "west"):
-        for product in ("H", "P"):
-            part = select(rows, region=region, product=product)
-            scores = []
-            for method in "SLWG":
-                bodies = []
-                for body in ("lunar", "mola", "mercury", "ceres"):
-                    cell = select(part, body=body, method=method)
-                    assert len(cell) == (30 if method == "L" else 10)
-                    bodies.append(recall(cell, method))
-                scores.append(mean(bodies))
-            s, l, w, g = scores
-            print(f"{region:8} {product:3}", *(f"{v:7.2f}" for v in scores + [l-s, g-w]))
-        bins = select(read("mercury"), region=region)
-        mercury = select(rows, region=region, body="mercury", product="H")
-        for m in "GW":
-            total = sum(int(b["eligible"]) for b in bins)
-            weighted = sum(float(b[m])*int(b["eligible"]) for b in bins)/total
-            assert isclose(weighted, recall(mercury, m))
-        print("  Mercury elevation G-W by minimum diameter (px)")
-        for b in bins:
-            print(" ", b["min_px"], "n =", b["eligible"],
-                  format(float(b["G"])-float(b["W"]), "+.2f"))
-    print("Preparation seconds, ready / first use")
-    for r in read("cost"):
-        print(r["method"], *(round(float(r[k]), 2) for k in ("ready", "first")))
-    print("Mars selection differences: set, best, loss, pick")
-    for weights in ("original", "refit"):
-        for control in ("random", "cosine"):
-            group = select(read("selection"), weights=weights, against=control)
-            assert len(group) == 6
-            values = [mean(float(r[k]) for r in group)
-                      for k in ("mean4", "reachable", "loss", "actual")]
-            assert isclose(values[1]-values[2], values[3], abs_tol=1e-9)
-            print(weights, control, *(format(v, "+.3f") for v in values))
+def audit():
+    folder = ROOT / "analysis"
+    if not folder.exists():
+        raise SystemExit("For --full download the complete repository (see README).")
+    with tempfile.TemporaryDirectory() as tmp:
+        work = Path(tmp)
+        shutil.copytree(folder, work / "analysis")
+        (work / "data").mkdir()
+        for script in ("check.py", "export.py"):
+            subprocess.run([sys.executable, "-I", "-B", "analysis/" + script], cwd=work, check=True)
+        for a, b in [("analysis/by-body.csv", "cnn.csv"),
+                     ("analysis/more/initialization.csv", "vit.csv"), ("data/sites.csv", "sites.csv")]:
+            if (work / a).read_bytes() != (ROOT / "data" / b).read_bytes():
+                raise SystemExit("Export mismatch: " + b)
+    print("PASS  Full replay and all three quickstart exports agree.")
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--strip", choices=["east", "west", "both"], default="east")
+    parser.add_argument("--full", action="store_true", help="also run the numerical audit")
+    args = parser.parse_args()
+    for line in (ROOT / "data" / "SHA256SUMS").read_text().splitlines():
+        digest, file = line.split()
+        if hashlib.sha256((ROOT / "data" / file).read_bytes()).hexdigest() != digest:
+            raise SystemExit("Checksum mismatch: " + file)
+    compare()
+    for region in (["east", "west"] if args.strip == "both" else [args.strip]):
+        survey(region)
+    if args.full:
+        audit()

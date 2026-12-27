@@ -1,0 +1,81 @@
+{
+  "checked": 1798284325.1644504,
+  "directory": "/data/ftp/zhouzb/Mars-WSE/work/ai4ps_comparison/persistent_20261217/artifacts/study248",
+  "fit": {
+    "unit_test": [
+      20,
+      0.03085133735368828
+    ],
+    "time": 6.659699440002441,
+    "cpu": 11.930971,
+    "node": "gpu16.gputest-qzyw.xtcs.nssdc.ac.cn",
+    "numpy": "2.2.6",
+    "src": "9b35c74d69dc63cf928bd0450ebff8c5c1bd2e8d2b4a8b896c72f6d4b9f7cd6c",
+    "plan": "1ffb223248b4178110ffc1e5dd089ffe523e05448aa6db6f857c1f18cd24028e"
+  },
+  "eval": {
+    "fit": {
+      "tag": "fit",
+      "code": 0,
+      "node": "gpu16.gputest-qzyw.xtcs.nssdc.ac.cn",
+      "start": 1798284052.3645384,
+      "elapsed": 6.854184627532959,
+      "script": "9b35c74d69dc63cf928bd0450ebff8c5c1bd2e8d2b4a8b896c72f6d4b9f7cd6c",
+      "log": "bfe92be3891ba8f591d9d0b991c0018c1d2075760e98f51128cbe1fcdd67a9ad"
+    },
+    "start": 1798284104.2883508,
+    "elapsed": 3.5551509857177734,
+    "code": 0,
+    "hash": "99b8768dbd88fdcae43f15eebecea5a48577e993c864cb8b1600ed34c18f566c",
+    "directory": "/data/ftp/zhouzb/Mars-WSE/work/ai4ps_comparison/persistent_20261217/artifacts/study248",
+    "script": "923cbc138cfdb678f93082717fc1d2623d229971f107d1f91328c54f1c3245bb",
+    "locked": "f7975e6fdac39a855e565463f60a53463147e7c69aaf0387c613c49835eab5ad",
+    "nbytes": 1213212
+  },
+  "validation": {
+    "all": {
+      "n": 73440,
+      "near": 4414,
+      "maxdiff": 2.7000623958883807e-13,
+      "cross": [
+        15,
+        394
+      ],
+      "changed_near": [
+        4402,
+        4412
+      ]
+    },
+    "three": {
+      "n": 36720,
+      "near": 1812,
+      "maxdiff": 2.5224267119483557e-13,
+      "cross": [
+        0,
+        79
+      ],
+      "changed_near": [
+        1809,
+        1812
+      ]
+    },
+    "time": 10.107830047607422,
+    "cpu": 26.441554,
+    "node": "gpu16.gputest-qzyw.xtcs.nssdc.ac.cn",
+    "numpy": "2.2.6",
+    "src": "4708077f0e1f584a972687c335b773da544f51998f741d4bb03f8c8686e0f22a",
+    "plan": "1ffb223248b4178110ffc1e5dd089ffe523e05448aa6db6f857c1f18cd24028e"
+  },
+  "inputs": {
+    "plan.md": "1ffb223248b4178110ffc1e5dd089ffe523e05448aa6db6f857c1f18cd24028e",
+    "fit.py": "9b35c74d69dc63cf928bd0450ebff8c5c1bd2e8d2b4a8b896c72f6d4b9f7cd6c",
+    "fit.log": "bfe92be3891ba8f591d9d0b991c0018c1d2075760e98f51128cbe1fcdd67a9ad",
+    "fit.exit.json": "732605a8721a063cce884fa5d36c21452ce3b3b46fa9c5a6a2a17fa44a74ad28",
+    "locked.json": "f7975e6fdac39a855e565463f60a53463147e7c69aaf0387c613c49835eab5ad",
+    "evaluate.py": "923cbc138cfdb678f93082717fc1d2623d229971f107d1f91328c54f1c3245bb",
+    "eval.exit.json": "19b4f2385566aee94e5c3e9f7f467604184644ea7366626d5ed0ffcaa5ebdc8e",
+    "check.py": "4708077f0e1f584a972687c335b773da544f51998f741d4bb03f8c8686e0f22a",
+    "check.log": "f37de62e3d6fc7aa5f72d65c43c12f2b4f2a91b8cc60d0b9d77485deb5259b96",
+    "check.exit.json": "b28a8f69c73b112e90499e1e76f4efac34791bc9dd3ffac901b6b069aedcd7cd"
+  }
+}
