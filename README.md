@@ -1,5 +1,5 @@
-<h1 align="center">AI4PS</h1>
-<p align="center"><strong>Weight-Space Programming, LoRA or Training from Scratch?<br>How Model Choice Shapes Planetary Crater Counts</strong></p>
+<h1 align="center">WSP vs LoRA vs Training from Scratch</h1>
+<p align="center"><strong>How Model Choice Shapes Planetary Crater Counts</strong></p>
 <p align="center">
   <a href="kits/AI4PS-Quickstart.zip"><strong>Quickstart ZIP</strong></a> &nbsp;·&nbsp;
   <a href="docs/guide.md">Paper results</a> &nbsp;·&nbsp;

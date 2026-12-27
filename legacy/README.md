@@ -13,7 +13,7 @@ Which model puts more known craters on a limited inspection list? This companion
 Use Python 3.9 or newer. The script needs only the standard library and runs offline.
 
 ```sh
-git clone https://github.com/zubin-zhou/AI4PS.git
+git clone https://github.com/zubin-zhou/Crater-WSP-LoRA-Scratch.git AI4PS
 cd AI4PS
 python reproduce.py
 ```
