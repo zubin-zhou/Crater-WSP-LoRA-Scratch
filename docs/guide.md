@@ -4,20 +4,21 @@
 
 ## From a table to its evidence
 
-The [table index](../analysis/mars/table-map.csv) maps all 46 tables to the original reference numbers or to new analyses. Tables 1 and 11 summarize prior work and practical recommendations. They do not report separate experiments.
+The [table index](../analysis/mars/table-map.csv) maps all 49 tables to the original reference numbers or to new analyses. Tables 1 and 11 summarize prior work and practical recommendations. They do not report separate experiments.
 
 | Paper tables | Evidence | What to check |
 |---|---|---|
 | 2–4 | [Survey caps](../analysis/caps.py) · [CNN inputs](../analysis/replay/inputs.npz) | Survey geometry, methods and four-body recall |
 | 5–7, 9 | [ViT contrasts](../analysis/more/initialization.csv) · [Sites](../data/sites.csv) | Route rankings, initialization and correct-bin recall. Table 9 adds counts from paired records. |
 | 8, 43 | [Mars programs](../analysis/mars/) · [Paired runs](../analysis/mars/pairs.csv) | Separate the choice of starting weights from the effect of enabling LoRA. |
+| 47–49 | [Post hoc matching checks](../analysis/mars/tolerance/) | Strict recall, six pairwise contrasts and a separate ten-contrast analysis of center and diameter tolerances |
 | 10, 45–46 | [Regional counts](../analysis/mars/blocks.json) · [Protocol](../analysis/mars/preregister.md) | Frozen evaluation in two new regions. The density comparison is descriptive. |
 | 12–34 | [Table checks](../analysis/verify42.py) · [Matching](../analysis/more/audit.py) · [Tolerance](../analysis/replay/tolerance/) · [Radius refits](../analysis/refit/) · [Paired controls](../analysis/paired/) | Site transitions, bounds, robustness and historical controls |
 | 35–36 | [Memory](../analysis/resources/profile.json) · [Area](../analysis/area/) | Recorded peaks and common-interior counts |
 | 37–41 | [Grouped counts](../analysis/survey/bands.json) · [Observed summaries](../analysis/survey/observed.json) · [Intervals](../analysis/survey/verify.py) | Calibration and retraining summaries, 45 simultaneous intervals across five families of 20,000 resamples each |
 | 40, 42, 44 | [Mars replay](../analysis/mars/replay.py) | Signed error terms for three routes, stricter matching and original-strip density errors |
 
-Run `python ai4ps.py replay --strip both --full` from the root after installing [the replay packages](../requirements.txt). This runs both analyses in a temporary directory. See [Mars results](../analysis/mars/) for a smaller run that keeps the output files. The original checks and archived extracts use the old numbers.
+Run `python ai4ps.py replay --strip both --full` from the root after installing [the replay packages](../requirements.txt). This runs all analyses in a temporary directory. See [Mars results](../analysis/mars/) for a smaller run that keeps the output files. The original checks and archived extracts use the old numbers.
 
 [check.py](../analysis/check.py) lists the original execution order. Some filenames retain the revision that introduced a test. The [reference extracts](../analysis/source/) contain table rows and numeric tokens for comparison, not a compilable manuscript. Some original study IDs in audit files refer to provenance only. No external study directories are required.
 

@@ -47,7 +47,9 @@ python -m pip install -r requirements.txt
 python ai4ps.py replay --strip both --full
 ```
 
-The replay reads archived experimental outputs, reruns the paired analyses in a temporary folder and checks all three CSV exports byte for byte. It also runs 182 checks on the Mars counts. The last line is `PASS  Full replay and all three quickstart exports agree.` See the [paper guide](docs/guide.md) and [table index](analysis/mars/table-map.csv). The standalone ZIP covers the three original CSV files only. The full replay starts from archived records and counts. It does not rerun training, inference or the original catalog matching for the new regions.
+The replay reads archived experimental outputs, reruns the paired analyses in a temporary folder and checks all three CSV exports byte for byte. It also runs 182 checks on the Mars counts and the [post hoc checks for Tables 47–49](analysis/mars/tolerance/). The last line is `PASS  Full replay and all three quickstart exports agree.` See the [paper guide](docs/guide.md) and [table index](analysis/mars/table-map.csv). The standalone ZIP covers the three original CSV files only. The full replay starts from archived records and counts. It does not rerun training, inference or the original catalog matching for the new regions.
+
+To check only Tables 47–49, run `python -B analysis/mars/tolerance/check.py`. Under the tighter rules, Selected LoRA retains 10.93% of complete craters in the correct bin. All three routes lose more recall when tightening the center rule alone than when tightening the diameter rule alone.
 
 ## Train on western Mars
 
@@ -68,6 +70,6 @@ The [training example](training/README.md) uses U-Net, DINOv3 and MOMO on one we
 <details>
 <summary>Version and earlier experiments</summary>
 
-The table numbering follows manuscript revision 48.2. Record the Git commit when reporting results. The [earlier 960-record study](legacy/) uses a different protocol. Its command is `python legacy/reproduce.py`. Keep its results separate from this release.
+The table numbering follows manuscript revision 48.5. Record the Git commit when reporting results. The [earlier 960-record study](legacy/) uses a different protocol. Its command is `python legacy/reproduce.py`. Keep its results separate from this release.
 
 </details>

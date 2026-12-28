@@ -45,3 +45,6 @@ paper_table,latex_label,original_table,scope
 44,tab:science47,,Mars replay
 45,tab:newloss,,Mars replay
 46,tab:newbias,,Mars replay
+47,tab:strictnew,,Mars tolerance strict
+48,tab:newpairs,,Mars tolerance strict
+49,tab:factor,,Mars tolerance factorial
