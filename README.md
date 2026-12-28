@@ -8,6 +8,8 @@
 </p>
 <p align="center">Moon &nbsp;·&nbsp; Mars &nbsp;·&nbsp; Mercury &nbsp;·&nbsp; Ceres</p>
 
+[Appendix G, v55 · Continuous diameters and Tables 29–30](analysis/mars/geometry/) (separate statistical replay)
+
 **Which training strategy recovers more craters in the right size bin when a survey team can inspect only a fixed number of candidates?** Weight-space programming (WSP) combines aligned donor weights. Selected LoRA adapts a donor with low-rank updates. Training from scratch fits a randomly initialized network.
 
 ## Start here
