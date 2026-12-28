@@ -1,0 +1,47 @@
+paper_table,latex_label,original_table,scope
+1,tab:prior,,Literature or advice
+2,tab:body,1,Public reference extract
+3,tab:routes,2,Public reference extract
+4,tab:endpoints,3,Public reference extract
+5,tab:commonroutes,4,Public reference extract
+6,tab:start,5,Public reference extract
+7,tab:choice,6,Public reference extract
+8,tab:edits,,Mars replay
+9,tab:group,7,Public paired CSV plus reference extracts
+10,tab:heldout,,Mars replay
+11,tab:guide,,Literature or advice
+12,tab:data,8,Public reference extract
+13,tab:head,9,Public reference extract
+14,tab:short,10,Public reference extract
+15,tab:full,11,Public reference extract
+16,tab:vitbudget,12,Public reference extract
+17,tab:time,13,Public reference extract
+18,tab:offset,14,Public reference extract
+19,tab:diameters,15,Public reference extract
+20,tab:sizepool,16,Public reference extract
+21,tab:fullbin,17,Public reference extract
+22,tab:events,18,Public reference extract
+23,tab:flow,19,Public reference extract
+24,tab:robust,20,Public reference extract
+25,tab:upper,21,Public reference extract
+26,tab:strict,22,Public reference extract
+27,tab:eligible,23,Public reference extract
+28,tab:stages,24,Public reference extract
+29,tab:ledger,25,Public reference extract
+30,tab:isolate,26,Public reference extract
+31,tab:pairlimits,27,Public reference extract
+32,tab:composition,28,Public reference extract
+33,tab:ordering,29,Public reference extract
+34,tab:refit,30,Public reference extract
+35,tab:memory43,31,Public reference extract
+36,tab:area43,32,Public reference extract
+37,tab:cal44,33,Public reference extract
+38,tab:calgaps44,34,Public reference extract
+39,tab:replay44,35,Public reference extract
+40,tab:regional44,36,Original and Mars replay
+41,tab:correct44,37,Public reference extract
+42,tab:strict46,,Mars replay
+43,tab:progtest,,Mars replay
+44,tab:science47,,Mars replay
+45,tab:newloss,,Mars replay
+46,tab:newbias,,Mars replay

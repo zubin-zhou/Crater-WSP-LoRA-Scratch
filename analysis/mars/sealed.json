@@ -1,0 +1,25 @@
+{
+  "time": "2026-12-28T00:23:17+08:00",
+  "pins": {
+    "select_sites.py": "e4b673518c96eb02a9736221b6abe96846f0dd8673aadf7311cde6008b0df7e7",
+    "sites.json": "11d0d006411ab55ff51ff4c4c9d6ccabc02b6d5e1364e60c6102b2d65b43b557",
+    "unitmask.py": "8fd24db2c68a306c60efddb483be8480f985c32dc31af1bc4e58c12fb42c67e5",
+    "units.npz": "287007c74acfde12feb3eab5b81c896adeb67fdd2377eef61b6f51c50e166be5",
+    "old_replay.py": "dcfd2496b86d461085e95cd252a81729f040895a7da4aea342a07e0cb6701595",
+    "old.json": "363a0b2e557b7d37015158ad1796a682c746d264a31be37295a4bc1ed8418e65",
+    "viking_header.bin": "5699da2f2ce6ab457e4a58a5526c7b68a7069d75153276f0767dc6903190bd5e",
+    "SIM3292_Global_Geology.shp": "9c0fbc204c1c7f108a854036d85f44c77531e85e0c03959eaea2b6cd33197f3a",
+    "SIM3292_Global_Geology.dbf": "06a7b40338f8f62e1d8192e07068fcb343ca7c2f02ffb353bead832ffa1d2bab",
+    "SIM3292_Global_Geology.shx": "c6e40da9148010bf93ac1cf57b4976635574e9b1977e5eef75c3930212011935",
+    "geo.zip": "ef75f059b1f2f5a47aff55e6c6e39500cf1ab65e743fabc5d463b97bc10b6541",
+    "../study217/pins.json": "2a30c1fc5ec6e2a1c4ab8825f2d26f5695c41ee6bb31bcda96e61b0e87700db0",
+    "../study224/pins.json": "7c55b1331cd53e2f8481e26eb288d65f8e0ccf4e1a3a5d8058de5e0cc03b8677",
+    "../study217/target_pins.json": "fc2c7deba614fff4a8ec821053c090610662f8da4953075adfbb9ce33107cf10",
+    "../study217/run.py": "a3249167dd7ce523186371de2c7054b196ffe9b17a3f32259b4d1df090a3318b",
+    "../study224/run.py": "1199813f36c8379c68bc0be8b216d05034bbe389c3d03e4f32b201817658bc2f",
+    "../eval188/scoreb.py": "24c7f77f9154611816b66e6a3039c0d9a0681f173e9bd90fbfc6f1653184945e",
+    "../eval188/cfg.json": "4922042c9c9abe729a1a61c4461bffd42dcf8e7c26578f8435f3dbaa3fd73338",
+    "../study290/counts.py": "bfd55e1881c533b2c8eefc3e6fd8546718dda6aaab44b905ee9a8f0945579a53",
+    "preregister.md": "2f1f9bc597ada0806dc94b137b1b2c4a8fd77738a987bf293cf70a34840f8a72"
+  }
+}

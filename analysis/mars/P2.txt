@@ -1,0 +1,10 @@
+t0 = 1.2 + 1.4 * large + 0.8 * gap
+t1 = t0 * (a - high(a))
+t2 = (0.9 - 0.4 * large) * (c - high(c))
+t3 = exp(t1 + t2)
+t4 = div(t3,sum(t3))
+t5 = div(x,0.6 + 0.4 * n)
+t6 = sum(t4 * t5)
+t7 = min(1,relu(0.5 + agree))
+t8 = 1 + 0.45 * relu(1 - shrink) * t7
+delta = t8 * t6

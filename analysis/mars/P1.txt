@@ -1,0 +1,12 @@
+t0 = 1.4 + 2.6 * large
+t1 = t0 * (0.65 + min(0.7, gap))
+t2 = t1 * (a - high(a))
+t3 = (0.9 - 0.45 * large) * (c - mean(c))
+t4 = div(exp(t2 + t3), sqrt(max(0.5, n)))
+t5 = div(t4, sum(t4))
+t6 = sum(t5 * x)
+t7 = sum(t5 * n)
+t8 = sqrt(spatial(t6 * t6))
+t9 = div(t7, max(0.25, t8))
+t10 = min(1.35, max(1, t9))
+delta = (1 + 0.65 * (t10 - 1)) * t6

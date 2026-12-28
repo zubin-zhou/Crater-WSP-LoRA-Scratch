@@ -17,7 +17,7 @@ Run commands from the repository root. Start with the first row for a quick chec
 | Goal | Command | What you need |
 |---|---|---|
 | Read the three main comparisons | `python ai4ps.py replay` | Python 3.9+ |
-| [Audit the paper tables](#full-statistical-replay) | `python ai4ps.py replay --full` | CPU and [replay packages](requirements.txt) |
+| [Check original and new surveys](#full-statistical-replay) | `python ai4ps.py replay --full` | CPU and [replay packages](requirements.txt) |
 | [Test the detectors](#train-on-western-mars) | `python ai4ps.py smoke` | CPU and [training preparation packages](training/requirements.txt) |
 | [Inspect a training profile](training/docs/experiments.md) | `python ai4ps.py plan momo` | Python 3.10 or 3.11 |
 | [Fit and score models](training/README.md) | `python ai4ps.py prepare` then follow the backbone guide | Local products and a compatible accelerator |
@@ -36,6 +36,8 @@ On eastern Mars, training from scratch gets close to the catalog fraction of lar
 | **Q2** Which training choices drive the gap? | Hold full updates fixed. Pretraining adds 19.01 to 38.88 recall points on the Moon and western Mars across two ViTs. | [Initialization controls](data/vit.csv) |
 | **Q3** Which craters enter the size distribution? | Follow 275 complete sites across 20 paired lists per strip. Use `python ai4ps.py replay --strip both` for both regions. | [5,500 paired records](data/sites.csv) |
 
+The [Mars comparisons](analysis/mars/) test the two generated WSP programs with and without LoRA. In two held-out regions, Selected LoRA gains **8.19 percentage points** over Mean WSP and **22.20** over training from scratch in correct-bin recall. These results use DINOv3 at 96 fitting tiles and eight calibration tiles. Pretrained full fine-tuning scores highest. All four pipelines underestimate the regional density difference. That comparison is descriptive because only 11 eligible large craters fall in region A.
+
 ## Full statistical replay
 
 In a fresh Python 3.10 environment, run:
@@ -45,7 +47,7 @@ python -m pip install -r requirements.txt
 python ai4ps.py replay --strip both --full
 ```
 
-The replay reads archived experimental outputs, reruns the paired analyses in a temporary folder and checks all three CSV exports byte for byte. The last line is `PASS  Full replay and all three quickstart exports agree.` See the [table map](docs/guide.md) for denominators, controls and matching assumptions.
+The replay reads archived experimental outputs, reruns the paired analyses in a temporary folder and checks all three CSV exports byte for byte. It also runs 182 checks on the Mars counts. The last line is `PASS  Full replay and all three quickstart exports agree.` See the [paper guide](docs/guide.md) and [table index](analysis/mars/table-map.csv). The standalone ZIP covers the three original CSV files only. The full replay starts from archived records and counts. It does not rerun training, inference or the original catalog matching for the new regions.
 
 ## Train on western Mars
 
@@ -66,6 +68,6 @@ The [training example](training/README.md) uses U-Net, DINOv3 and MOMO on one we
 <details>
 <summary>Version and earlier experiments</summary>
 
-This release accompanies manuscript revision 44. Record the Git commit when reporting results. The [earlier 960-record study](legacy/) uses a different protocol. Its command is `python legacy/reproduce.py`. Keep its results separate from this release.
+The table numbering follows manuscript revision 48.2. Record the Git commit when reporting results. The [earlier 960-record study](legacy/) uses a different protocol. Its command is `python legacy/reproduce.py`. Keep its results separate from this release.
 
 </details>

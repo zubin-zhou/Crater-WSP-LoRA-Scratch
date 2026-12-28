@@ -6,6 +6,7 @@
 |---|---|
 | Quickstart | The three CSV files match their SHA-256 entries. |
 | Full replay | Archived inputs reproduce the checked paper statistics and regenerate the three CSV files byte for byte. |
+| [Mars comparisons](../analysis/mars/) | The full replay also checks 182 groups of estimates against 465 archived entries, including paired effects, interval endpoints and signed density errors. It checks the link between the protocol and the archived prediction inventory without regenerating predictions. |
 | Prepared inputs | Hashes cover four bodies, the active grayscale channel, labels, normalization and western Mars query pixels. The catalog geometry is checked separately. |
 | Scoring the same masks | The tested Windows and Linux runs agreed on all 6,984 hit decisions and 24 candidate counts for the U-Net example including its ridge control. |
 | Training new models | Exact weights, masks and individual hits can vary with the environment. The example is a workflow check, not an acceptance threshold for recall. |

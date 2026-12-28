@@ -77,6 +77,8 @@ def audit():
                      ("analysis/more/initialization.csv", "vit.csv"), ("data/sites.csv", "sites.csv")]:
             if (work / a).read_bytes() != (ROOT / "data" / b).read_bytes():
                 raise SystemExit("Export mismatch: " + b)
+        subprocess.run([sys.executable, "-B", "analysis/mars/replay.py"],
+                       cwd=work, check=True)
     print("PASS  Full replay and all three quickstart exports agree.")
 
 
