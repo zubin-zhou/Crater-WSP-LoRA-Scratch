@@ -8,7 +8,9 @@
 </p>
 <p align="center">Moon &nbsp;·&nbsp; Mars &nbsp;·&nbsp; Mercury &nbsp;·&nbsp; Ceres</p>
 
-[Appendix G, v55 · Continuous diameters and Tables 29–30](analysis/mars/geometry/) (separate statistical replay)
+**[Current figure and table index (v56)](analysis/index-v56.csv)** · [Appendix G, continuous diameters and Tables 30–31](analysis/mars/geometry/) (separate replay)
+
+Use the v56 number and page first. Repeated entries link one item to multiple sources. The legacy columns refer to the [historical table index](analysis/mars/table-map.csv). The evidence commit pins the underlying files. Older guides and scripts retain their original numbers, including Tables 29–30 for Appendix G in v55.
 
 **Which training strategy recovers more craters in the right size bin when a survey team can inspect only a fixed number of candidates?** Weight-space programming (WSP) combines aligned donor weights. Selected LoRA adapts a donor with low-rank updates. Training from scratch fits a randomly initialized network.
 
@@ -49,7 +51,7 @@ python -m pip install -r requirements.txt
 python ai4ps.py replay --strip both --full
 ```
 
-The replay reads archived experimental outputs, reruns the paired analyses in a temporary folder and checks all three CSV exports byte for byte. It also runs 182 checks on the Mars counts and the [post hoc checks for Tables 47–49](analysis/mars/tolerance/). The last line is `PASS  Full replay and all three quickstart exports agree.` See the [paper guide](docs/guide.md) and [table index](analysis/mars/table-map.csv). The standalone ZIP covers the three original CSV files only. The full replay starts from archived records and counts. It does not rerun training, inference or the original catalog matching for the new regions.
+The replay reads archived experimental outputs, reruns the paired analyses in a temporary folder and checks all three CSV exports byte for byte. It also runs 182 checks on the Mars counts and the [post hoc checks for Tables 47–49](analysis/mars/tolerance/). The last line is `PASS  Full replay and all three quickstart exports agree.` See the [paper guide](docs/guide.md) and [historical table index](analysis/mars/table-map.csv). The standalone ZIP covers the three original CSV files only. The full replay starts from archived records and counts. It does not rerun training, inference or the original catalog matching for the new regions.
 
 The full replay includes [Table 50](analysis/mars/same-donor/). Run `python -B analysis/mars/same-donor/check.py` for the post hoc same-donor comparison alone.
 
