@@ -4,7 +4,7 @@
 
 ## From a table to its evidence
 
-The [table index](../analysis/mars/table-map.csv) maps all 49 tables to the original reference numbers or to new analyses. Tables 1 and 11 summarize prior work and practical recommendations. They do not report separate experiments.
+The [table index](../analysis/mars/table-map.csv) maps all 50 tables to the original reference numbers or to new analyses. Tables 1 and 11 summarize prior work and practical recommendations. They do not report separate experiments.
 
 | Paper tables | Evidence | What to check |
 |---|---|---|
@@ -12,6 +12,7 @@ The [table index](../analysis/mars/table-map.csv) maps all 49 tables to the orig
 | 5–7, 9 | [ViT contrasts](../analysis/more/initialization.csv) · [Sites](../data/sites.csv) | Route rankings, initialization and correct-bin recall. Table 9 adds counts from paired records. |
 | 8, 43 | [Mars programs](../analysis/mars/) · [Paired runs](../analysis/mars/pairs.csv) | Separate the choice of starting weights from the effect of enabling LoRA. |
 | 47–49 | [Post hoc matching checks](../analysis/mars/tolerance/) | Strict recall, six pairwise contrasts and a separate ten-contrast analysis of center and diameter tolerances |
+| [Appendix X, Table 50](../analysis/mars/same-donor/) | Paired frozen donor and Selected LoRA, post hoc | Four simultaneous intervals under two matching rules |
 | 10, 45–46 | [Regional counts](../analysis/mars/blocks.json) · [Protocol](../analysis/mars/preregister.md) | Frozen evaluation in two new regions. The density comparison is descriptive. |
 | 12–34 | [Table checks](../analysis/verify42.py) · [Matching](../analysis/more/audit.py) · [Tolerance](../analysis/replay/tolerance/) · [Radius refits](../analysis/refit/) · [Paired controls](../analysis/paired/) | Site transitions, bounds, robustness and historical controls |
 | 35–36 | [Memory](../analysis/resources/profile.json) · [Area](../analysis/area/) | Recorded peaks and common-interior counts |

@@ -81,6 +81,8 @@ def audit():
                        cwd=work, check=True)
         subprocess.run([sys.executable, "-B", "analysis/mars/tolerance/check.py"],
                        cwd=work, check=True)
+        subprocess.run([sys.executable, "-B", "analysis/mars/same-donor/check.py"],
+                       cwd=work, check=True)
     print("PASS  Full replay and all three quickstart exports agree.")
 
 

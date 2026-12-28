@@ -48,3 +48,4 @@ paper_table,latex_label,original_table,scope
 47,tab:strictnew,,Mars tolerance strict
 48,tab:newpairs,,Mars tolerance strict
 49,tab:factor,,Mars tolerance factorial
+50,tab:samedonor,,Mars same-donor control
