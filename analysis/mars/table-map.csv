@@ -8,7 +8,7 @@ paper_table,latex_label,original_table,scope
 7,tab:choice,6,Public reference extract
 8,tab:edits,,Mars replay
 9,tab:group,7,Public paired CSV plus reference extracts
-10,tab:heldout,,Mars replay
+10,tab:heldout,,Mars replay + tolerance + same-donor + donor-catalog
 11,tab:guide,,Literature or advice
 12,tab:data,8,Public reference extract
 13,tab:head,9,Public reference extract
@@ -49,3 +49,5 @@ paper_table,latex_label,original_table,scope
 48,tab:newpairs,,Mars tolerance strict
 49,tab:factor,,Mars tolerance factorial
 50,tab:samedonor,,Mars same-donor control
+51,tab:fullnew,,Mars donor-catalog
+52,tab:liunew,,Mars donor-catalog

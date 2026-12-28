@@ -51,6 +51,8 @@ The replay reads archived experimental outputs, reruns the paired analyses in a 
 
 The full replay includes [Table 50](analysis/mars/same-donor/). Run `python -B analysis/mars/same-donor/check.py` for the post hoc same-donor comparison alone.
 
+[Tables 10, 51 and 52](analysis/mars/donor-catalog/) cover full fine-tuning from the same donor and a second reference catalog. Run `python -B analysis/mars/donor-catalog/check.py` to print the new Table 10 row, rates and simultaneous intervals.
+
 To check only Tables 47–49, run `python -B analysis/mars/tolerance/check.py`. Under the tighter rules, Selected LoRA retains 10.93% of complete craters in the correct bin. All three routes lose more recall when tightening the center rule alone than when tightening the diameter rule alone.
 
 ## Train on western Mars

@@ -4,7 +4,7 @@
 
 ## From a table to its evidence
 
-The [table index](../analysis/mars/table-map.csv) maps all 50 tables to the original reference numbers or to new analyses. Tables 1 and 11 summarize prior work and practical recommendations. They do not report separate experiments.
+The [table index](../analysis/mars/table-map.csv) maps all 52 tables to the original reference numbers or to new analyses. Tables 1 and 11 summarize prior work and practical recommendations. They do not report separate experiments.
 
 | Paper tables | Evidence | What to check |
 |---|---|---|
@@ -13,7 +13,8 @@ The [table index](../analysis/mars/table-map.csv) maps all 50 tables to the orig
 | 8, 43 | [Mars programs](../analysis/mars/) · [Paired runs](../analysis/mars/pairs.csv) | Separate the choice of starting weights from the effect of enabling LoRA. |
 | 47–49 | [Post hoc matching checks](../analysis/mars/tolerance/) | Strict recall, six pairwise contrasts and a separate ten-contrast analysis of center and diameter tolerances |
 | [Appendix X, Table 50](../analysis/mars/same-donor/) | Paired frozen donor and Selected LoRA, post hoc | Four simultaneous intervals under two matching rules |
-| 10, 45–46 | [Regional counts](../analysis/mars/blocks.json) · [Protocol](../analysis/mars/preregister.md) | Frozen evaluation in two new regions. The density comparison is descriptive. |
+| [Appendix Y, Tables 10, 51–52](../analysis/mars/donor-catalog/) | Post hoc full donor fit and cross-catalog replay | Four update contrasts and eight catalog contrasts |
+| 10, 45–46 | [Regional counts](../analysis/mars/blocks.json) · [Protocol](../analysis/mars/preregister.md) | Original comparisons in two new regions. See Appendix Y for the added row. The density comparison is descriptive. |
 | 12–34 | [Table checks](../analysis/verify42.py) · [Matching](../analysis/more/audit.py) · [Tolerance](../analysis/replay/tolerance/) · [Radius refits](../analysis/refit/) · [Paired controls](../analysis/paired/) | Site transitions, bounds, robustness and historical controls |
 | 35–36 | [Memory](../analysis/resources/profile.json) · [Area](../analysis/area/) | Recorded peaks and common-interior counts |
 | 37–41 | [Grouped counts](../analysis/survey/bands.json) · [Observed summaries](../analysis/survey/observed.json) · [Intervals](../analysis/survey/verify.py) | Calibration and retraining summaries, 45 simultaneous intervals across five families of 20,000 resamples each |

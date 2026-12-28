@@ -63,3 +63,7 @@ The authors supply analysis code, numerical summaries, research instructions, ch
 - We used [Meta DINOv3](https://github.com/facebookresearch/dinov3) under the [DINOv3 license](https://github.com/facebookresearch/dinov3/blob/main/LICENSE.md).
 
 This directory distributes no image pixels, map layers, individual catalog rows, model weights or upstream model implementations. Obtain those products from their providers under the applicable terms.
+
+## Appendix Y
+
+[Reproduce the additional row in Table 10 and Tables 51–52](donor-catalog/). Run `python -B analysis/mars/donor-catalog/check.py` from the root or use the full replay.
