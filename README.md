@@ -10,7 +10,9 @@
 
 **[Current figure and table index (v56)](analysis/index-v56.csv)** · [Appendix G, continuous diameters and Tables 30–31](analysis/mars/geometry/) (separate replay)
 
-Use the v56 number and page first. Repeated entries link one item to multiple sources. The legacy columns refer to the [historical table index](analysis/mars/table-map.csv). The evidence commit pins the underlying files. Older guides and scripts retain their original numbers, including Tables 29–30 for Appendix G in v55.
+[Appendix H, Table 32](analysis/mars/boundaries/) checks latitude boundaries. Run `python -B analysis/mars/boundaries/check.py` with NumPy or use the full replay below.
+
+Use the v56 number and page first. Repeated entries link one item to multiple sources. The legacy columns refer to the [historical table index](analysis/mars/table-map.csv). The evidence commit pins earlier files. Table 32 uses the grouped counts in this checkout. Older guides and scripts retain their original numbers, including Tables 29–30 for Appendix G in v55.
 
 **Which training strategy recovers more craters in the right size bin when a survey team can inspect only a fixed number of candidates?** Weight-space programming (WSP) combines aligned donor weights. Selected LoRA adapts a donor with low-rank updates. Training from scratch fits a randomly initialized network.
 

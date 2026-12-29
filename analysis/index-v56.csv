@@ -36,6 +36,7 @@ tab,28,20,tab:memory43,35,tab:memory43,Public reference extract,corresponding ta
 tab,29,20,tab:calgaps44,38,tab:calgaps44,Public reference extract,corresponding table,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
 tab,30,21,tab:arc,,analysis/mars/geometry/check.py,Grouped statistical replay,Appendix G grouped counts. Also covers continuous diameter contrasts. No refitting or rematching.,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
 tab,31,21,tab:arcgain,,analysis/mars/geometry/check.py,Grouped statistical replay,Appendix G grouped counts. Also covers continuous diameter contrasts. No refitting or rematching.,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+tab,32,22,tab:seams,,analysis/mars/boundaries/check.py,Grouped statistical replay,Appendix H post hoc boundary analysis. Counts in this checkout. No refitting or rematching.,
 fig,1,2,fig:craters,,data/sites.csv,Matched diameters only,East draw 4 split 1 detector 0 sites 105/156/61. No imagery or proposal centers.,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
 fig,2,3,fig:study,5,tab:commonroutes,Public reference extract,related aggregate only,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
 fig,2,3,fig:study,7,tab:choice,Public reference extract,related aggregate only,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
