@@ -2,7 +2,11 @@
 
 [Home](../README.md) · [Three CSV files](../data/) · [Analysis code and inputs](../analysis/)
 
-## From a table to its evidence
+## Current paper
+
+Find the figure or table number and page in the [v57 index](../analysis/index-v57.csv). Multiple rows identify different evidence for the same item. Table 7 separates the first pair from two new pairs. [Appendix I](../analysis/mars/regions/) replays the new panel and Tables 33–35 with `python -B analysis/mars/regions/check.py`. Use [Appendix H](../analysis/mars/boundaries/) for Table 32 and [Appendix G](../analysis/mars/geometry/) for Tables 30–31.
+
+## Original analysis numbering
 
 The [table index](../analysis/mars/table-map.csv) maps all 52 tables to the original reference numbers or to new analyses. Tables 1 and 11 summarize prior work and practical recommendations. They do not report separate experiments.
 

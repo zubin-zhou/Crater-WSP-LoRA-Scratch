@@ -8,11 +8,7 @@
 </p>
 <p align="center">Moon &nbsp;·&nbsp; Mars &nbsp;·&nbsp; Mercury &nbsp;·&nbsp; Ceres</p>
 
-**[Current figure and table index (v56)](analysis/index-v56.csv)** · [Appendix G, continuous diameters and Tables 30–31](analysis/mars/geometry/) (separate replay)
-
-[Appendix H, Table 32](analysis/mars/boundaries/) checks latitude boundaries. Run `python -B analysis/mars/boundaries/check.py` with NumPy or use the full replay below.
-
-Use the v56 number and page first. Repeated entries link one item to multiple sources. The legacy columns refer to the [historical table index](analysis/mars/table-map.csv). The evidence commit pins earlier files. Table 32 uses the grouped counts in this checkout. Older guides and scripts retain their original numbers, including Tables 29–30 for Appendix G in v55.
+**[Figure and table index (v57)](analysis/index-v57.csv)** · [G. Diameters and detectors](analysis/mars/geometry/) · [H. Latitude boundaries](analysis/mars/boundaries/) · [I. Two new region pairs](analysis/mars/regions/)
 
 **Which training strategy recovers more craters in the right size bin when a survey team can inspect only a fixed number of candidates?** Weight-space programming (WSP) combines aligned donor weights. Selected LoRA adapts a donor with low-rank updates. Training from scratch fits a randomly initialized network.
 
@@ -24,6 +20,7 @@ Run commands from the repository root. Start with the first row for a quick chec
 |---|---|---|
 | Read the three main comparisons | `python ai4ps.py replay` | Python 3.9+ |
 | [Check original and new surveys](#full-statistical-replay) | `python ai4ps.py replay --full` | CPU and [replay packages](requirements.txt) |
+| [Replay the two new Mars pairs](analysis/mars/regions/) | `python -B analysis/mars/regions/check.py` | CPU and NumPy 2.0.2 |
 | [Test the detectors](#train-on-western-mars) | `python ai4ps.py smoke` | CPU and [training preparation packages](training/requirements.txt) |
 | [Inspect a training profile](training/docs/experiments.md) | `python ai4ps.py plan momo` | Python 3.10 or 3.11 |
 | [Fit and score models](training/README.md) | `python ai4ps.py prepare` then follow the backbone guide | Local products and a compatible accelerator |
@@ -42,7 +39,9 @@ On eastern Mars, training from scratch gets close to the catalog fraction of lar
 | **Q2** Which training choices drive the gap? | Hold full updates fixed. Pretraining adds 19.01 to 38.88 recall points on the Moon and western Mars across two ViTs. | [Initialization controls](data/vit.csv) |
 | **Q3** Which craters enter the size distribution? | Follow 275 complete sites across 20 paired lists per strip. Use `python ai4ps.py replay --strip both` for both regions. | [5,500 paired records](data/sites.csv) |
 
-The [Mars comparisons](analysis/mars/) test the two generated WSP programs with and without LoRA. In two held-out regions, Selected LoRA gains **8.19 percentage points** over Mean WSP and **22.20** over training from scratch in correct-bin recall. These results use DINOv3 at 96 fitting tiles and eight calibration tiles. Pretrained full fine-tuning scores highest. All four pipelines underestimate the regional density difference. That comparison is descriptive because only 11 eligible large craters fall in region A.
+The [Mars comparisons](analysis/mars/) test the two generated WSP programs with and without LoRA. In the first held-out pair (A and B), Selected LoRA gains **8.19 percentage points** over Mean WSP and **22.20** over training from scratch in correct-bin recall. These results use DINOv3 at 96 fitting tiles and eight calibration tiles. Pretrained full fine-tuning scores highest. All four pipelines underestimate the regional density difference. That comparison is descriptive because only 11 eligible large craters fall in region A.
+
+In [two further pairs](analysis/mars/regions/), Selected LoRA beat training from scratch by **15.28 and 18.67 points** in correct-bin recall. Most of the gain came from recovering missed craters. Both comparisons with Mean WSP remained uncertain. All three routes preserved the regional order but underestimated the catalog density gap. Density comparisons are descriptive.
 
 ## Full statistical replay
 
@@ -54,6 +53,8 @@ python ai4ps.py replay --strip both --full
 ```
 
 The replay reads archived experimental outputs, reruns the paired analyses in a temporary folder and checks all three CSV exports byte for byte. It also runs 182 checks on the Mars counts and the [post hoc checks for Tables 47–49](analysis/mars/tolerance/). The last line is `PASS  Full replay and all three quickstart exports agree.` See the [paper guide](docs/guide.md) and [historical table index](analysis/mars/table-map.csv). The standalone ZIP covers the three original CSV files only. The full replay starts from archived records and counts. It does not rerun training, inference or the original catalog matching for the new regions.
+
+Use the [v57 index](analysis/index-v57.csv) for the current numbers. Some items draw on multiple sources. Older guides and commands below use the [legacy numbering](analysis/mars/table-map.csv). The full replay includes [Appendix H](analysis/mars/boundaries/) and [Appendix I](analysis/mars/regions/). Run `python -B analysis/mars/geometry/check.py` separately for Appendix G.
 
 The full replay includes [Table 50](analysis/mars/same-donor/). Run `python -B analysis/mars/same-donor/check.py` for the post hoc same-donor comparison alone.
 

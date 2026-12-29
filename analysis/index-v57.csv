@@ -1,0 +1,56 @@
+kind,v57,page,label,legacy_table,legacy_label_or_file,coverage,scope,evidence_commit
+tab,1,2,tab:prior,1,tab:prior,Literature or advice,literature comparison,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+tab,2,4,tab:routes,3,tab:routes,Public reference extract,corresponding table,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+tab,3,4,tab:budgetshort,4,tab:endpoints,Public reference extract,selected or combined rows,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+tab,4,5,tab:reversal,5,tab:commonroutes,Public reference extract,corresponding table,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+tab,5,5,tab:edits,8,tab:edits,Mars replay,corresponding table,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+tab,6,6,tab:controls51,6,tab:start,Public reference extract,selected or combined rows,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+tab,6,6,tab:controls51,7,tab:choice,Public reference extract,selected or combined rows,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+tab,6,6,tab:controls51,50,tab:samedonor,Mars same-donor control,selected or combined rows,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+tab,6,6,tab:controls51,51,tab:fullnew,Mars donor-catalog,selected or combined rows,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+tab,7,8,tab:heldout,10,tab:heldout,Mars replay + tolerance + same-donor + donor-catalog,A/B panel only. selected or combined rows,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+tab,7,8,tab:heldout,47,tab:strictnew,Mars tolerance strict,A/B panel only. selected or combined rows,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+tab,7,8,tab:heldout,50,tab:samedonor,Mars same-donor control,A/B panel only. selected or combined rows,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+tab,7,8,tab:heldout,51,tab:fullnew,Mars donor-catalog,A/B panel only. selected or combined rows,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+tab,8,8,tab:surveyguide,,,Survey advice,"Synthesis of Sections 4-6 and Tables 7, 28 and 30. No separate estimate.",a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+tab,9,10,tab:data,12,tab:data,Public reference extract,corresponding table,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+tab,10,10,tab:body,2,tab:body,Public reference extract,corresponding table,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+tab,11,12,tab:endpoints,4,tab:endpoints,Public reference extract,corresponding table,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+tab,12,12,tab:commonroutes,5,tab:commonroutes,Public reference extract,corresponding table,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+tab,13,12,tab:short,14,tab:short,Public reference extract,corresponding table,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+tab,14,13,tab:start,6,tab:start,Public reference extract,corresponding table,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+tab,15,13,tab:choice,7,tab:choice,Public reference extract,corresponding table,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+tab,16,14,tab:progtest,43,tab:progtest,Mars replay,corresponding table,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+tab,17,16,tab:group,9,tab:group,Public paired CSV plus reference extracts,corresponding table,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+tab,18,16,tab:ledger,29,tab:ledger,Public reference extract,corresponding table,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+tab,19,17,tab:regional44,40,tab:regional44,Original and Mars replay,corresponding table,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+tab,20,17,tab:newloss,45,tab:newloss,Mars replay,corresponding table,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+tab,21,17,tab:newbias,46,tab:newbias,Mars replay,corresponding table,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+tab,22,18,tab:newpairs,48,tab:newpairs,Mars tolerance strict,corresponding table,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+tab,23,18,tab:factor,49,tab:factor,Mars tolerance factorial,corresponding table,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+tab,24,19,tab:samedonor,50,tab:samedonor,Mars same-donor control,corresponding table,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+tab,25,19,tab:fullnew,51,tab:fullnew,Mars donor-catalog,corresponding table,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+tab,26,19,tab:liunew,52,tab:liunew,Mars donor-catalog,corresponding table,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+tab,27,20,tab:time,17,tab:time,Public reference extract,corresponding table,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+tab,28,20,tab:memory43,35,tab:memory43,Public reference extract,corresponding table,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+tab,29,20,tab:calgaps44,38,tab:calgaps44,Public reference extract,corresponding table,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+tab,30,21,tab:arc,,analysis/mars/geometry/check.py,Grouped statistical replay,Appendix G grouped counts. Also covers continuous diameter contrasts. No refitting or rematching.,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+tab,31,21,tab:arcgain,,analysis/mars/geometry/check.py,Grouped statistical replay,Appendix G grouped counts. Also covers continuous diameter contrasts. No refitting or rematching.,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+tab,32,22,tab:seams,,analysis/mars/boundaries/check.py,Grouped statistical replay,Appendix H post hoc boundary analysis. Counts in this checkout. No refitting or rematching.,
+fig,1,2,fig:craters,,data/sites.csv,Matched diameters only,East draw 4 split 1 detector 0 sites 105/156/61. No imagery or proposal centers.,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+fig,2,3,fig:study,5,tab:commonroutes,Public reference extract,related aggregate only,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+fig,2,3,fig:study,7,tab:choice,Public reference extract,related aggregate only,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+fig,2,3,fig:study,32,tab:composition,Public reference extract,related aggregate only,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+fig,3,4,fig:inputs,,,Products in Table 9,Coordinates in Appendix A. No imagery in statistical replay.,
+fig,4,7,fig:retention,24,tab:robust,Public reference extract,related aggregate only,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+fig,4,7,fig:retention,25,tab:upper,Public reference extract,related aggregate only,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+fig,4,7,fig:retention,26,tab:strict,Public reference extract,related aggregate only,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+fig,5,7,fig:gap,40,tab:regional44,Original and Mars replay,related aggregate only,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+fig,5,7,fig:gap,46,tab:newbias,Mars replay,related aggregate only,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+fig,6,16,fig:opportunity,30,tab:isolate,Public reference extract,related aggregate only,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+fig,6,16,fig:opportunity,32,tab:composition,Public reference extract,related aggregate only,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+fig,6,16,fig:opportunity,33,tab:ordering,Public reference extract,related aggregate only,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
+tab,7,8,tab:heldout,,analysis/mars/regions/check.py,Grouped statistical replay,new pair panel,
+tab,33,22,tab:regionrep,,analysis/mars/regions/check.py,Grouped statistical replay,eligibility from grouped counts and stored row totals. Geography supplied.,
+tab,34,23,tab:pairedrep,,analysis/mars/regions/check.py,Grouped statistical replay,eight registered contrasts. Intervals for recall only.,
+tab,35,23,tab:densityrep,,analysis/mars/regions/check.py,Grouped statistical replay,descriptive density contrasts,

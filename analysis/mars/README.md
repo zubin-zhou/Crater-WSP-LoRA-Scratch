@@ -1,6 +1,8 @@
 # Recompute the Mars comparisons
 
-[Paper guide](../../docs/guide.md) · [All table numbers](table-map.csv) · [Data sources](../../training/docs/data.md)
+[Paper guide](../../docs/guide.md) · [v57 index](../index-v57.csv) · [Legacy tables](table-map.csv) · [Data sources](../../training/docs/data.md)
+
+[Appendix I](regions/) checks two new pairs separately from the first pair (A and B). Run `python -B analysis/mars/regions/check.py` from the root for the lower panel of Table 7 and Tables 33–35. [Appendix H](boundaries/) checks boundary choices in A and B. The analyses below retain their original numbering.
 
 The paired runs test whether LoRA adds recall when the starting weights are fixed. The regional test compares complete routes on new terrain. It includes donor selection and excludes the two generated programs.
 
