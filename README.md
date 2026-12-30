@@ -21,6 +21,7 @@ Run commands from the repository root. Start with the first row for a quick chec
 | Read the three main comparisons | `python ai4ps.py replay` | Python 3.9+ |
 | [Check original and new surveys](#full-statistical-replay) | `python ai4ps.py replay --full` | CPU and [replay packages](requirements.txt) |
 | [Check density errors and band omissions](analysis/mars/density.md) | `python -B analysis/mars/density.py` | CPU and NumPy 2.0.2 |
+| [Test hypothetical shared omissions (Appendix E.1)](analysis/mars/density.md#shared-omissions) | `python -B analysis/mars/shared_omissions.py` | Python 3.9+ |
 | [Replay the two new Mars pairs](analysis/mars/regions/) | `python -B analysis/mars/regions/check.py` | CPU and NumPy 2.0.2 |
 | [Test the detectors](#train-on-western-mars) | `python ai4ps.py smoke` | CPU and [training preparation packages](training/requirements.txt) |
 | [Inspect a training profile](training/docs/experiments.md) | `python ai4ps.py plan momo` | Python 3.10 or 3.11 |

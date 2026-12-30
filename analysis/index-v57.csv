@@ -50,7 +50,7 @@ fig,5,7,fig:gap,46,tab:newbias,Mars replay,related aggregate only,a1a9ac1807c1bd
 fig,6,16,fig:opportunity,30,tab:isolate,Public reference extract,related aggregate only,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
 fig,6,16,fig:opportunity,32,tab:composition,Public reference extract,related aggregate only,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
 fig,6,16,fig:opportunity,33,tab:ordering,Public reference extract,related aggregate only,a1a9ac1807c1bd5910e74872efe230f4d58b9cce
-tab,7,8,tab:heldout,,analysis/mars/regions/check.py,Grouped statistical replay,new pair panel,
+tab,7,8,tab:heldout,,analysis/mars/regions/check.py,Grouped statistical replay,new pair panel including paired recall intervals from Table 34,
 tab,33,22,tab:regionrep,,analysis/mars/regions/check.py,Grouped statistical replay,eligibility from grouped counts and stored row totals. Geography supplied.,
 tab,34,23,tab:pairedrep,,analysis/mars/regions/check.py,Grouped statistical replay,eight registered contrasts. Intervals for recall only.,
 tab,35,23,tab:densityrep,,analysis/mars/regions/check.py,Grouped statistical replay,descriptive density contrasts,

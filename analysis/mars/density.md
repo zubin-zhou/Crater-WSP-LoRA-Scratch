@@ -37,3 +37,19 @@ Only ten eligible large craters lie in the southern volcanic window.
 
 These are post hoc accounting checks. They do not identify terrain effects,
 estimate jointly missed craters or establish a stable ranking across regions.
+
+## Shared omissions
+
+For Appendix E.1 in v57.6, run
+`python -B analysis/mars/shared_omissions.py` from the repository root.
+The full replay also passes `analysis/mars/original.npz` as an argument
+to verify the inputs against the published block counts with NumPy.
+
+Suppose only the eastern interior has additional craters of 20 to under
+40 km that the catalog and all three routes missed. Keep predictions,
+areas and matches fixed. Each extra crater raises the east minus west
+catalog contrast by 1 / 0.280296 craters per million square kilometres.
+One changes the sign from -2.36 to +1.20. Four put the reference above
+the midpoint of the two estimates (9.75), where Selected LoRA becomes
+closer than Mean WSP with estimated diameters. These thresholds apply
+only to this scenario. They give no estimate of actual omissions.
